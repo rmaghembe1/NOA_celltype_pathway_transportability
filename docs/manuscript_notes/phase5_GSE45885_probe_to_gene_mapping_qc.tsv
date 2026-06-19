@@ -1,0 +1,11 @@
+metric	value
+n_expression_probes_total	33297
+n_platform_annotation_rows	33297
+n_platform_probes_mapped_to_symbol	22195
+n_expression_probes_matched_to_symbol	22195
+percent_expression_probes_matched_to_symbol	66.6576568459621
+n_gene_symbols_after_probe_collapse	20003
+n_samples	31
+probe_id_column_used	ID
+symbol_column_used	Gene symbol
+mapping_source	GPL6244_platform_table.tsv

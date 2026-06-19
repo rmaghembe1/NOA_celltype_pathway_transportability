@@ -1,0 +1,7 @@
+item	boundary
+Bulk transcriptomic interpretation	Bulk shifts are partly compositional and should not be interpreted as pure per-cell differential expression.
+Biomarker framing	The analysis supports transportable biological programmes, not standalone diagnostic biomarkers.
+GSE216907 comparator size	Non-NOA comparator groups are small and heterogeneous; strongest claims should rely on cross-dataset concordance.
+GSE45885 platform overlap	Major-compartment signatures have acceptable overlap; low-overlap refined spermatid signatures should remain supplementary or be interpreted cautiously.
+Sertoli/Leydig signals	Sertoli and Leydig signatures show context-dependent behaviour and should not be overgeneralised as monotonic severity markers.
+Causal inference	Transcriptomic transportability does not establish causality; it identifies reproducible cell-type/niche programme structure.

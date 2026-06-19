@@ -1,0 +1,2 @@
+object	n_genes	n_cells	n_nonzero	sparsity	duplicated_gene_names	duplicated_cell_names	missing_gene_names	all_nonnegative
+GSE149512_primary_qc_filtered_sparse_matrix	44453	50685	121902960	0.9458954580364322	0	0	0	TRUE

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "NOA cell-type pathway transportability workflow"
+message: "If you use this workflow, please cite the associated manuscript."
+type: software
+authors:
+  - family-names: Maghembe
+    given-names: Reuben S.
+    email: rmaghembe@gmail.com
+repository-code: "https://github.com/rmaghembe1/NOA_celltype_pathway_transportability"
+abstract: "Reproducible workflow for single-cell-informed transcriptomic transportability analysis in human non-obstructive azoospermia."
+keywords:
+  - non-obstructive azoospermia
+  - single-cell transcriptomics
+  - bulk transcriptomics
+  - testis
+  - infertility
+  - transportability
+license: MIT

@@ -1,0 +1,2 @@
+object	n_samples	n_genes	n_cells	n_nonzero	sparsity	duplicated_gene_names	duplicated_cell_names	missing_gene_names	all_nonnegative
+GSE149512_primary_merged_sparse_matrix	11	44453	52076	123173757	0.9467916864036547	0	0	0	TRUE

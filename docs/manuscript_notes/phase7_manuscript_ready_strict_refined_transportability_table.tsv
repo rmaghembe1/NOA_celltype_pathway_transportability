@@ -1,0 +1,8 @@
+Signature	GSE216907 direction	GSE216907 Cohen d	GSE216907 FDR	GSE45885 direction	GSE45885 rho	GSE45885 FDR	GSE45885 overlap (%)	Evidence tier
+spermatid_flagellar_germ_cell	lower_in_NOA	-6.75	0.006	decreases_with_histology_severity	-0.77	7.13e-06	72	Tier_1_concordant_FDR_significant_both
+elongating_late_spermatid	lower_in_NOA	-15.31	0.006	decreases_with_histology_severity	-0.73	2.75e-05	74	Tier_1_concordant_FDR_significant_both
+spermatogonia_early_germ_cell	lower_in_NOA	-2.61	0.006	decreases_with_histology_severity	-0.42	0.034	96	Tier_1_concordant_FDR_significant_both
+macrophage	higher_in_NOA	3.07	0.006	increases_with_histology_severity	0.57	0.002	76	Tier_1_concordant_FDR_significant_both
+fibroblast_ECM_stromal	higher_in_NOA	2.37	0.007	increases_with_histology_severity	0.47	0.015	98	Tier_1_concordant_FDR_significant_both
+KS_enriched_fibroblast_stromal_Leydig_Sertoli_mixed	higher_in_NOA	3.28	0.006	increases_with_histology_severity	0.41	0.036	82	Tier_1_concordant_FDR_significant_both
+fibroblast_stromal	higher_in_NOA	2.44	0.010	increases_with_histology_severity	0.40	0.036	98	Tier_1_concordant_FDR_significant_both

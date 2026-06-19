@@ -1,0 +1,6 @@
+threshold_name	n_cells_before	n_cells_after	n_removed	percent_retained
+lenient_nFeature500_nCount500	52076	50774	1302	97.4998079729626
+moderate_nFeature700_nCount700	52076	49520	2556	95.09178892388049
+recommended_nFeature500_nCount500_nFeature8000	52076	50685	1391	97.32890390967049
+upper_only_nFeature8000	52076	51987	89	99.82909593670789
+very_lenient_nFeature300_nCount300	52076	51889	187	99.64090944004916
