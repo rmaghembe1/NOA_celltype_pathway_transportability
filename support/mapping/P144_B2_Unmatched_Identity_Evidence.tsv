@@ -1,0 +1,1433 @@
+dataset	family	signature	entry_order	submitted_gene	original_format_candidate	in_inspected_raw	hgnc_ids	approved_symbols	reference_labels_for_unique_id	candidate_matrix_labels	status	approved_for_scoring
+GSE216907	historical_major	germ_cell	7	RP11.171N4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	germ_cell	26	RP11.844P9.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	germ_cell	29	AP001048.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	germ_cell	33	RP11.90C4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	germ_cell	38	LINC01511		1	HGNC:51200	LINC01511	LINC01511		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	germ_cell	44	RP11.397C12.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	germ_cell	47	RP11.395P13.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	germ_cell	53	U82695.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	germ_cell	58	LINC00442		1	HGNC:42779	LINC00442	LINC00442		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	germ_cell	59	XX.FW81066F1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	germ_cell	61	LINC01120		1	HGNC:49265	LINC01120	LINC01120		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	germ_cell	63	AY269186.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	germ_cell	67	CTC.523E23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	germ_cell	69	RP11.458K10.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	germ_cell	72	ERVW.1	ERVW-1	1	HGNC:13525	ERVW-1	ERVW.1	ERVW-1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	germ_cell	82	AF067845.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	germ_cell	84	RP11.161I10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	germ_cell	86	POM121L7		1	HGNC:35444	POM121L7P	POM121L7	POM121L7P	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	germ_cell	87	RP11.301G19.1		1	HGNC:39055	ERVH-3	RP11.301G19.1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	germ_cell	89	AF178030.2		1	HGNC:56224	TRPS1-AS1	AF178030.2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	germ_cell	95	LINC01351		1	HGNC:50577	BRINP3-DT	LINC01351		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	germ_cell	99	CTD.2006O16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	immune_lymphoid	61	LINC00152		1	HGNC:28717	CYTOR	LINC00152		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	immune_lymphoid	74	FYB		1	HGNC:4036	FYB1	FYB	FYB1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	immune_lymphoid	94	HLA.F	HLA-F	1	HGNC:4963	HLA-F	HLA.F	HLA-F	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	immune_lymphoid	99	RARRES3		1	HGNC:9869	PLAAT4	RARRES3	PLAAT4	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	immune_mast	2	RP11.354E11.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	immune_mast	9	C1orf186		1	HGNC:25341	RHEX	C1orf186	RHEX	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	immune_mast	38	SDPR		1	HGNC:10690	CAVIN2	SDPR	CAVIN2	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	immune_myeloid	21	HLA.DRB1	HLA-DRB1	1	HGNC:4948	HLA-DRB1	HLA.DRB1	HLA-DRB1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	immune_myeloid	26	HLA.DOA	HLA-DOA	1	HGNC:4936	HLA-DOA	HLA.DOA	HLA-DOA	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	immune_myeloid	32	CXorf21		1	HGNC:25667	TASL	CXorf21	TASL	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	immune_myeloid	56	HLA.DQA1	HLA-DQA1	1	HGNC:4942	HLA-DQA1	HLA.DQA1	HLA-DQA1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	immune_myeloid	59	RP11.386I14.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	immune_myeloid	65	HLA.DPB1	HLA-DPB1	1	HGNC:4940	HLA-DPB1	HLA.DPB1	HLA-DPB1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	immune_myeloid	69	HLA.DMA	HLA-DMA	1	HGNC:4934	HLA-DMA	HLA.DMA	HLA-DMA	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	immune_myeloid	75	HLA.DPA1	HLA-DPA1	1	HGNC:4938	HLA-DPA1	HLA.DPA1	HLA-DPA1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	immune_myeloid	82	FAM49A		1	HGNC:25373	CYRIA	FAM49A	CYRIA	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	immune_myeloid	86	HLA.DMB	HLA-DMB	1	HGNC:4935	HLA-DMB	HLA.DMB	HLA-DMB	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	immune_myeloid	96	HLA.DRA	HLA-DRA	1	HGNC:4947	HLA-DRA	HLA.DRA	HLA-DRA	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	somatic_Leydig	33	AC104654.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	somatic_Leydig	34	WISP2		1	HGNC:12770	CCN5	WISP2	CCN5	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	somatic_Leydig	51	LINC01497		1	HGNC:51163	LINC01497	LINC01497		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	somatic_Sertoli	1	LINC00684		1	HGNC:44268	FAM236A	LINC00684	FAM236A	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	somatic_Sertoli	6	NKX2.8	NKX2-8	1	HGNC:16364	NKX2-8	NKX2.8	NKX2-8	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	somatic_Sertoli	29	DHH		1	HGNC:2865	DHH	DHH		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	somatic_Sertoli	30	SEPT14		1	HGNC:33280	SEPTIN14	SEPT14	SEPTIN14	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	somatic_Sertoli	38	MIR202HG		1	HGNC:49402	MIR202HG	MIR202HG		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	somatic_Sertoli	48	RP11.14N7.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	somatic_Sertoli	60	RP5.862P8.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_major	somatic_Sertoli	89	HIST1H1C		1	HGNC:4716	H1-2	HIST1H1C	H1-2	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	somatic_mixed	5	LINC00844		1	HGNC:45031	LINC00844	LINC00844		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	somatic_mixed	6	XIST		1	HGNC:12810	XIST	XIST		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	somatic_mixed	10	SEPT1		1	HGNC:2879	SEPTIN1	SEPT1	SEPTIN1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	somatic_mixed	16	TBX2.AS1		1	HGNC:50355	TBX2-AS1	TBX2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	somatic_mixed	19	SELM		1	HGNC:30397	SELENOM	SELM	SELENOM	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	somatic_mixed	29	SNHG9		1	HGNC:33102	SNHG9	SNHG9		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	somatic_mixed	66	H1FX		1	HGNC:4722	H1-10	H1FX	H1-10	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	somatic_mixed	78	DNM3OS		1	HGNC:41228	DNM3OS	DNM3OS		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	somatic_mixed	88	ZFAS1		1	HGNC:33101	ZFAS1	ZFAS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	somatic_mixed	90	MEG3		1	HGNC:14575	MEG3	MEG3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	somatic_stromal	16	FOXC2		1	HGNC:3801	FOXC2	FOXC2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	somatic_stromal	41	C15orf59		1	HGNC:33753	INSYN1	C15orf59	INSYN1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	somatic_stromal	56	WISP2		1	HGNC:12770	CCN5	WISP2	CCN5	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	somatic_stromal	96	CTGF		1	HGNC:2500	CCN2	CTGF	CCN2	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	vascular_endothelial	17	CXorf36		1	HGNC:25866	DIPK2B	CXorf36	DIPK2B	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	vascular_endothelial	50	PCAT19		1	HGNC:49593	PCAT19	PCAT19		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	vascular_endothelial	65	SENCR		1	HGNC:44177	SENCR	SENCR		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	vascular_endothelial	70	C10orf128		1	HGNC:27274	TMEM273	C10orf128	TMEM273	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	vascular_endothelial	73	EFNB2		1	HGNC:3227	EFNB2	EFNB2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	vascular_endothelial	95	SERTAD4.AS1		1	HGNC:32019	SERTAD4-AS1	SERTAD4.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_major	vascular_mural_stromal	8	GUCY1A3		1	HGNC:4685	GUCY1A1	GUCY1A3	GUCY1A1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	vascular_mural_stromal	21	GUCY1B3		1	HGNC:4687	GUCY1B1	GUCY1B3	GUCY1B1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	vascular_mural_stromal	40	FAM129A		1	HGNC:16784	NIBAN1	FAM129A	NIBAN1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_major	vascular_mural_stromal	76	TBX2.AS1		1	HGNC:50355	TBX2-AS1	TBX2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	AZFa_enriched_fibroblast_ECM_stromal	7	MEG3		1	HGNC:14575	MEG3	MEG3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	AZFa_enriched_fibroblast_ECM_stromal	23	WISP2		1	HGNC:12770	CCN5	WISP2	CCN5	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	AZFa_enriched_fibroblast_ECM_stromal	28	LINC00844		1	HGNC:45031	LINC00844	LINC00844		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	AZFa_enriched_fibroblast_ECM_stromal	30	HHIP.AS1		1	HGNC:44182	HHIP-AS1	HHIP.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	AZFa_enriched_fibroblast_ECM_stromal	46	AC090498.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	AZFa_enriched_peritubular_fibroblast_stromal	23	CARMN		1	HGNC:42872	CARMN	CARMN		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	AZFa_enriched_peritubular_fibroblast_stromal	26	METTL12		1	HGNC:33113	CSKMT	METTL12	CSKMT	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	AZFa_enriched_peritubular_fibroblast_stromal	32	NR2F2.AS1		1	HGNC:44222	NR2F2-AS1	NR2F2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	AZFa_enriched_peritubular_fibroblast_stromal	43	MEG3		1	HGNC:14575	MEG3	MEG3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	KS_enriched_fibroblast_stromal_Leydig_Sertoli_mixed	5	LINC00844		1	HGNC:45031	LINC00844	LINC00844		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	KS_enriched_fibroblast_stromal_Leydig_Sertoli_mixed	6	XIST		1	HGNC:12810	XIST	XIST		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	KS_enriched_fibroblast_stromal_Leydig_Sertoli_mixed	10	SEPT1		1	HGNC:2879	SEPTIN1	SEPT1	SEPTIN1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	KS_enriched_fibroblast_stromal_Leydig_Sertoli_mixed	16	TBX2.AS1		1	HGNC:50355	TBX2-AS1	TBX2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	KS_enriched_fibroblast_stromal_Leydig_Sertoli_mixed	19	SELM		1	HGNC:30397	SELENOM	SELM	SELENOM	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	KS_enriched_fibroblast_stromal_Leydig_Sertoli_mixed	29	SNHG9		1	HGNC:33102	SNHG9	SNHG9		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	Leydig_cell	33	AC104654.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	Leydig_cell	34	WISP2		1	HGNC:12770	CCN5	WISP2	CCN5	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	Sertoli_cell_like	19	DHH		1	HGNC:2865	DHH	DHH		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	Sertoli_cell_like	20	SEPT14		1	HGNC:33280	SEPTIN14	SEPT14	SEPTIN14	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	Sertoli_cell_like	43	RP5.862P8.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	Sertoli_or_testicular_epithelial_secretory	1	LINC00684		1	HGNC:44268	FAM236A	LINC00684	FAM236A	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	Sertoli_or_testicular_epithelial_secretory	4	NKX2.8	NKX2-8	1	HGNC:16364	NKX2-8	NKX2.8	NKX2-8	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	Sertoli_or_testicular_epithelial_secretory	12	MIR202HG		1	HGNC:49402	MIR202HG	MIR202HG		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	Sertoli_or_testicular_epithelial_secretory	15	RP11.14N7.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	Sertoli_or_testicular_epithelial_secretory	22	HIST1H1C		1	HGNC:4716	H1-2	HIST1H1C	H1-2	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	Sertoli_or_testicular_epithelial_secretory	40	RP11.277P12.20		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	elongating_late_spermatid	2	LINC00442		1	HGNC:42779	LINC00442	LINC00442		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	elongating_late_spermatid	13	RP11.73O6.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	elongating_late_spermatid	14	RP11.805I24.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	elongating_late_spermatid	18	AC007557.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	elongating_late_spermatid	19	C17orf74		1	HGNC:27315	SPEM2	C17orf74	SPEM2	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	elongating_late_spermatid	30	RP5.956O18.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	elongating_late_spermatid	33	RP11.168O16.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	elongating_late_spermatid	38	RP11.219E7.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	elongating_late_spermatid	42	RP11.1277A3.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	elongating_late_spermatid	43	AC006946.15		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	elongating_late_spermatid	44	RP11.846C15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	elongating_late_spermatid	46	LINC00700		1	HGNC:27422	LINC00700	LINC00700		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	elongating_late_spermatid	47	KIAA1211		1	HGNC:29219	CRACD	KIAA1211	CRACD	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	elongating_late_spermatid	49	RP11.505K9.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	endothelial_cell	17	CXorf36		1	HGNC:25866	DIPK2B	CXorf36	DIPK2B	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	endothelial_cell	50	PCAT19		1	HGNC:49593	PCAT19	PCAT19		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	fibroblast_ECM_stromal	16	WISP2		1	HGNC:12770	CCN5	WISP2	CCN5	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	fibroblast_stromal	7	WISP2		1	HGNC:12770	CCN5	WISP2	CCN5	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	inflammatory_macrophage_monocyte	15	HLA.DOA	HLA-DOA	1	HGNC:4936	HLA-DOA	HLA.DOA	HLA-DOA	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	inflammatory_macrophage_monocyte	48	FAM49A		1	HGNC:25373	CYRIA	FAM49A	CYRIA	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	inflammatory_macrophage_monocyte	50	HLA.DMB	HLA-DMB	1	HGNC:4935	HLA-DMB	HLA.DMB	HLA-DMB	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	late_spermatid	3	RP11.322N21.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	5	RP11.599B13.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	6	CTD.2647E9.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	8	FGF14.AS1		1	HGNC:40237	FGF14-AS1	FGF14.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	late_spermatid	9	CTD.2196E14.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	11	RP11.158M2.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	13	RP11.288L9.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	14	CSNK1G2.AS1		1	HGNC:28604	CSNK1G2-AS1	CSNK1G2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	late_spermatid	15	TRBV7.3	TRBV7-3	1	HGNC:12237	TRBV7-3	TRBV7.3	TRBV7-3	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	late_spermatid	16	RP11.53L24.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	17	RP11.554L12.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	18	CTD.2050I18.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	21	RP11.62G11.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	24	LINC00919		1	HGNC:48610	LINC00919	LINC00919		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	late_spermatid	25	RP11.38C18.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	26	CTD.2647L4.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	28	RP5.1002M8.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	29	RP11.483P21.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	30	SLIT1.AS1		1	HGNC:51198	SLIT1-AS1	SLIT1.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	late_spermatid	31	AC007557.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	33	RP11.600L4.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	36	RP11.421P23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	37	AC007795.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	38	RP11.180C1.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	39	RP11.158I23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	40	TEX36.AS1		1	HGNC:49500	TEX36-AS1	TEX36.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	late_spermatid	43	RP11.67C2.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	44	RP11.544A12.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	45	RP11.21B23.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	47	RP11.385M4.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	48	AC004623.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	late_spermatid	50	RP11.168L7.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	macrophage	10	HLA.DRB1	HLA-DRB1	1	HGNC:4948	HLA-DRB1	HLA.DRB1	HLA-DRB1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	macrophage	15	CXorf21		1	HGNC:25667	TASL	CXorf21	TASL	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	macrophage	23	HLA.DQA1	HLA-DQA1	1	HGNC:4942	HLA-DQA1	HLA.DQA1	HLA-DQA1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	macrophage	24	RP11.386I14.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	macrophage	27	HLA.DPB1	HLA-DPB1	1	HGNC:4940	HLA-DPB1	HLA.DPB1	HLA-DPB1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	macrophage	29	HLA.DMA	HLA-DMA	1	HGNC:4934	HLA-DMA	HLA.DMA	HLA-DMA	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	macrophage	32	HLA.DPA1	HLA-DPA1	1	HGNC:4938	HLA-DPA1	HLA.DPA1	HLA-DPA1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	macrophage	42	HLA.DRA	HLA-DRA	1	HGNC:4947	HLA-DRA	HLA.DRA	HLA-DRA	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	macrophage	47	MARCH1		1	HGNC:26077	MARCHF1	MARCH1	MARCHF1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	macrophage	48	HLA.DQB1	HLA-DQB1	1	HGNC:4944	HLA-DQB1	HLA.DQB1	HLA-DQB1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	mast_cell	2	RP11.354E11.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	mast_cell	9	C1orf186		1	HGNC:25341	RHEX	C1orf186	RHEX	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	mast_cell	38	SDPR		1	HGNC:10690	CAVIN2	SDPR	CAVIN2	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	1	RP11.301G19.1		1	HGNC:39055	ERVH-3	RP11.301G19.1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	3	OVOS2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	5	RP11.703C10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	9	RP11.403N16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	11	ERICH3.AS1		1	HGNC:41093	ERICH3-AS1	ERICH3.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	12	RP11.360P21.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	13	AC004906.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	17	RP11.168E17.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	19	RP11.46H11.12		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	20	CTD.2015H6.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	21	RP11.268P4.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	22	AC013733.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	23	RP11.753D20.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	24	RP11.386I8.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	25	TCP10		1	HGNC:11656	TCP10L3	TCP10	TCP10L3	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	26	CACTIN.AS1		1	HGNC:31391	CACTIN-AS1	CACTIN.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	29	RP11.805I24.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	32	RP11.663P9.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	34	RP11.4C20.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	35	RP11.217B1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	36	LINC01070		1	HGNC:49110	LINC01070	LINC01070		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	37	RP1.117P20.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	38	LINC00615		1	HGNC:26343	LINC00615	LINC00615		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	40	SGK494		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	42	RP11.844P9.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	43	RP11.142G1.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	44	RP11.702F3.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	45	RP11.126O1.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	46	AC005301.8		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_germ_cell	48	RP5.899B16.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	1	CTC.523E23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	2	AF067845.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	3	POM121L7		1	HGNC:35444	POM121L7P	POM121L7	POM121L7P	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	7	KB.1592A4.15		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	10	RP11.299H22.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	11	HIST1H2AA		1	HGNC:18729	H2AC1	HIST1H2AA	H2AC1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	13	LINC00837		1	HGNC:27436	LINC00837	LINC00837		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	14	CTD.2008P7.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	16	CTC.523E23.5		1	HGNC:56003	LINC02965	CTC.523E23.5		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	17	CTD.2081C10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	19	LINC00930		1	HGNC:48620	LINC00930	LINC00930		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	21	RP11.713M15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	23	FAM225A		1	HGNC:27855	FAM225A	FAM225A		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	26	DGCR9		1	HGNC:16757	DGCR5	DGCR5|DGCR9	DGCR5	HOLD_REFERENCE_ID_COLLISION	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	28	LINC01022		1	HGNC:48998	LINC01022	LINC01022		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	30	RP11.753D20.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	31	LINC00964		1	HGNC:27226	LINC00964	LINC00964		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	32	FAM225B		1	HGNC:21865	FAM225B	FAM225B		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	33	RP11.755F10.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	34	RP11.403N16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	35	RP3.468B3.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	36	HIST1H2BA		1	HGNC:18730	H2BC1	HIST1H2BA	H2BC1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	37	RP1.37N7.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	39	RP11.335L23.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	43	RP11.404F10.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	45	RP11.65L19.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_postmeiotic_transition_germ_cell	50	LINC00865		1	HGNC:45170	LINC00865	LINC00865|LINC01374		HOLD_REFERENCE_ID_COLLISION	NO
+GSE216907	historical_refined	meiotic_spermatocyte	9	RP11.844P9.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_spermatocyte	19	U82695.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_spermatocyte	23	LINC01120		1	HGNC:49265	LINC01120	LINC01120		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	meiotic_spermatocyte	35	RP13.347D8.7		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_spermatocyte	36	TDRG1		1	HGNC:43642	TDRG1	TDRG1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	meiotic_spermatocyte	42	RP3.468B3.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	meiotic_spermatocyte	44	CTD.2036P10.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	pericyte_peritubular_smooth_muscle	5	GUCY1A3		1	HGNC:4685	GUCY1A1	GUCY1A3	GUCY1A1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	pericyte_peritubular_smooth_muscle	14	GUCY1B3		1	HGNC:4687	GUCY1B1	GUCY1B3	GUCY1B1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	pericyte_peritubular_smooth_muscle	30	FAM129A		1	HGNC:16784	NIBAN1	FAM129A	NIBAN1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	peritubular_myoid_contractile_stromal	7	FOXC2		1	HGNC:3801	FOXC2	FOXC2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	peritubular_myoid_contractile_stromal	17	C15orf59		1	HGNC:33753	INSYN1	C15orf59	INSYN1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	peritubular_myoid_contractile_stromal	49	CTGF		1	HGNC:2500	CCN2	CTGF	CCN2	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	peritubular_myoid_smooth_muscle	20	GUCY1A3		1	HGNC:4685	GUCY1A1	GUCY1A3	GUCY1A1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	peritubular_myoid_smooth_muscle	31	GUCY1B3		1	HGNC:4687	GUCY1B1	GUCY1B3	GUCY1B1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	peritubular_myoid_smooth_muscle	38	TBX2.AS1		1	HGNC:50355	TBX2-AS1	TBX2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	1	RP11.458K10.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	3	RP11.730G20.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	4	PCAT2		1	HGNC:45089	PCAT2	PCAT2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	5	AC073628.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	6	RP11.307O10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	7	RP11.20L19.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	9	RP1.45I4.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	11	RP11.297M9.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	12	LINC00254		1	HGNC:14160	LINC00254	LINC00254		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	13	LINC01556		1	HGNC:21195	LINC01556	LINC01556		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	15	AC016644.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	18	AC015971.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	19	RP11.796I2.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	20	CTC.436P18.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	22	AC105339.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	23	RP11.665J16.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	26	RP11.324J13.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	27	RP11.413G15.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	28	XIRP2.AS1		1	HGNC:40679	XIRP2-AS1	XIRP2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	30	RP11.781A6.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	31	RP11.58O3.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	33	RP11.617I14.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	34	RP11.383M4.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	35	RP5.855F14.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	36	RP11.462P6.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	37	RP11.463D19.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	38	RP11.366L20.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	40	RP11.342A1.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	41	AC091770.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	42	RP11.102C16.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	43	RP11.344L13.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	44	RP11.839G9.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	45	RP11.349E4.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	46	AC007461.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	47	RP11.806J6.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	48	RP11.124I4.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	49	JARID2.AS1		1	HGNC:40314	JARID2-AS1	JARID2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	postmeiotic_round_spermatid	50	AC010967.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	postmeiotic_spermatid_biased_germ_cell	15	LINC01511		1	HGNC:51200	LINC01511	LINC01511		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_elongating_spermatid	1	RP11.171N4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	2	AP001048.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	4	XX.FW81066F1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	5	ERVW.1	ERVW-1	1	HGNC:13525	ERVW-1	ERVW.1	ERVW-1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	round_elongating_spermatid	6	RP11.114O8.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	8	CTD.2010I22.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	9	RP11.26N15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	10	AC009411.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	15	RP4.650F12.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	16	RP11.119J18.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	18	MURC		1	HGNC:33742	CAVIN4	MURC	CAVIN4	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	round_elongating_spermatid	19	RP11.394A14.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	21	AC104777.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	23	RP11.374P20.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	27	LINC00917		1	HGNC:48607	LINC00917	LINC00917		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_elongating_spermatid	31	RP11.70F11.8		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	32	DOCK4.AS1		1	HGNC:40876	DOCK4-AS1	DOCK4.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_elongating_spermatid	33	RP13.884E18.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	34	IL12A.AS1		1	HGNC:49094	IL12A-AS1	IL12A.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_elongating_spermatid	36	RP11.298H24.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	39	RP11.12L8.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	40	RP11.353N4.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	41	RP11.665I14.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	42	RP11.526A4.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	43	AC005324.7		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	44	RP11.114J13.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	45	RP11.223P11.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	47	RP11.548M13.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_elongating_spermatid	48	DIAPH3.AS2		1	HGNC:39916	DIAPH3-AS2	DIAPH3.AS2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_elongating_spermatid	50	RP11.473M10.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	6	LVCAT1		1	HGNC:53418	LINC02475	LVCAT1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	7	RP5.1023B21.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	12	LINC00911		1	HGNC:48596	LINC00911	LINC00911		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	13	TEX40		1	HGNC:19231	CATSPERZ	TEX40	CATSPERZ	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	14	OVOS2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	18	RP11.1223D19.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	19	CTD.2538C1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	24	RP11.620J15.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	27	LINC01191		1	HGNC:49595	LINC01191	LINC01191		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	29	H3F3C		1	HGNC:33164	H3-5	H3F3C	H3-5	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	30	RGMB.AS1		1	HGNC:48666	RGMB-AS1	RGMB.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	33	RP11.231D20.2		1	HGNC:55254	IKBKB-DT	RP11.231D20.2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	36	RP11.390F4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	37	RP11.80F22.15		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	39	AC005754.7		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	40	ZNF793.AS1		1	HGNC:51303	ZNF793-AS1	ZNF793.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	42	LINC00882		1	HGNC:48568	LINC00882	LINC00882		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	47	APITD1		1	HGNC:23163	CENPS	APITD1	CENPS	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	48	CH17.140K24.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_late_spermatid_with_erythroid_signal	50	RP11.705C15.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	1	RP11.90C4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	2	RP11.397C12.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	3	RP11.395P13.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	4	AY269186.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	6	RP11.161I10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	7	AF178030.2		1	HGNC:56224	TRPS1-AS1	AF178030.2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_spermatid	8	LINC01351		1	HGNC:50577	BRINP3-DT	LINC01351		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_spermatid	9	CTD.2006O16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	10	RP11.480O10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	11	RP11.5P22.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	12	AC138647.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	13	RP11.100M12.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	14	RP1.149C7.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	16	AC005592.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	17	RP11.718B12.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	18	RP11.488L1.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	19	RP11.156K13.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	20	RP11.340A13.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	21	LINC00703		1	HGNC:44677	LINC00703	LINC00703		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_spermatid	22	LINC01100		1	HGNC:49224	LINC01100	LINC01100		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_spermatid	23	MLIP.AS1		1	HGNC:40963	MLIP-AS1	MLIP.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_spermatid	25	RP11.252M21.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	26	DPP10.AS3		1	HGNC:40939	DPP10-AS3	DPP10.AS3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_spermatid	27	AC092687.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	28	RP11.354H21.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	29	AC118653.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	30	AC104781.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	31	RP11.612A1.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	32	CTD.2525I3.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	33	RP11.537A6.9		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	34	RP11.543A18.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	35	RP11.216N14.9		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	36	AC019064.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	37	RP11.789F5.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	38	CTD.2161F6.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	39	AC078842.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	40	ARNTL2.AS1		1	HGNC:49892	BMAL2-AS1	ARNTL2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_spermatid	41	RP11.944C7.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	42	RP11.254I22.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	43	LINC00384		1	HGNC:42711	LINC00384	LINC00384		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_spermatid	44	RP11.109A6.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	45	RP11.297L17.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	46	PLS1.AS1		1	HGNC:40451	PLS1-AS1	PLS1.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_spermatid	47	RP11.785F11.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid	49	NLGN1.AS1		1	HGNC:40676	NLGN1-AS1	NLGN1.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_spermatid	50	H1FOO		1	HGNC:18463	H1-8	H1FOO	H1-8	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	1	RP1.117P20.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	2	JMJD1C.AS1		1	HGNC:28222	JMJD1C-AS1	JMJD1C.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	3	RP5.1023B21.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	4	RP3.512B11.3		1	HGNC:56039	DSP-AS1	RP3.512B11.3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	5	RP11.542F9.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	6	RP11.760D2.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	7	RP1.90J20.8		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	8	RP1.50J22.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	9	LINC01309		1	HGNC:50497	LINC01309	LINC01309		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	11	RP11.474P2.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	12	TEX40		1	HGNC:19231	CATSPERZ	TEX40	CATSPERZ	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	15	CTD.3187F8.11		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	18	RP11.973N13.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	19	CTC.254B4.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	20	LINC01360		1	HGNC:50593	LINC01360	LINC01360		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	23	RP11.407N17.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	25	RP11.417O18.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	26	RP11.745C15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	27	ENO1.AS1		1	HGNC:40214	ENO1-AS1	ENO1.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	28	RP11.431M7.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	29	AC108056.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	30	RP11.506B6.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	33	RP11.517B11.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	35	RP5.897D18.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	36	RP11.380D11.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	37	RP11.180O5.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	40	CTD.2649C14.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	41	AC079354.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	42	LINC01016		1	HGNC:48991	LINC01016	LINC01016		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	43	RP11.108H9.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	44	RP11.820I16.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	45	CTD.2013N24.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	46	LINC00167		1	HGNC:30468	PRDM10-DT	LINC00167		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	48	RP11.805I24.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	49	AC007391.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	round_spermatid_like_germ_cell	50	GS1.18A18.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	spermatid_flagellar_germ_cell	9	AC114271.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	spermatid_flagellar_germ_cell	11	AC079742.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	spermatid_flagellar_germ_cell	13	LINC00588		1	HGNC:24494	LINC00588	LINC00588		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	spermatid_flagellar_germ_cell	16	RP11.515E23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	spermatid_flagellar_germ_cell	17	RP11.932O9.9		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	spermatid_flagellar_germ_cell	19	WDR63		1	HGNC:30711	DNAI3	WDR63	DNAI3	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	spermatid_flagellar_germ_cell	20	MRGPRG.AS1		1	HGNC:26691	MRGPRG-AS1	MRGPRG.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	spermatid_flagellar_germ_cell	27	RP11.805I24.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	spermatid_flagellar_germ_cell	31	RP11.162D16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	spermatid_flagellar_germ_cell	36	LINC00567		1	HGNC:43711	LINC00567	LINC00567		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	historical_refined	spermatid_flagellar_germ_cell	38	C16orf71		1	HGNC:25081	DNAAF8	C16orf71	DNAAF8	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	historical_refined	spermatid_flagellar_germ_cell	44	DKFZP434H168		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	spermatid_flagellar_germ_cell	48	RP1.101D8.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	historical_refined	spermatogonia_early_germ_cell	34	RP11.157E16.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	1	RP11.552I14.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	2	AC015922.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	5	FOXD3.AS1		1	HGNC:40241	FOXD3-AS1	FOXD3.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A5	germ_cell	6	RP11.676F20.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	8	CASC22		1	HGNC:50627	CASC22	CASC22		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A5	germ_cell	9	RP13.638C3.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	11	C6orf229		1	HGNC:49394	ARMH2	C6orf229	ARMH2	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A5	germ_cell	13	RP11.428K3.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	15	RP11.171N4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	17	AC000099.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	19	RP11.67L3.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	20	RP11.547C13.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	21	RP11.114O8.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	26	RP11.473M10.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	27	WDR63		1	HGNC:30711	DNAI3	WDR63	DNAI3	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A5	germ_cell	28	CTB.113P19.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	29	RP11.532M24.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	31	CTD.2560E9.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	34	AC004381.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	35	RP11.506B6.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	41	RP11.307P5.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	42	RP11.201M22.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	44	AC006116.17		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	45	RP4.665J23.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	48	LINC01598		1	HGNC:51597	FAM242A	LINC01598		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A5	germ_cell	56	CTD.2170G1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	59	C6orf10		1	HGNC:13922	TSBP1	C6orf10	TSBP1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A5	germ_cell	60	RP4.650F12.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	61	ALS2CR11		1	HGNC:14438	CATSPERT	ALS2CR11	C2CD6	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A5	germ_cell	62	AC009158.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	63	RP5.937E21.8		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	64	RP11.702F3.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	65	AC006277.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	66	RP11.542F9.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	67	AC073628.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	68	RP11.1223D19.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	69	SHANK2.AS1		1	HGNC:40014	SHANK2-AS1	SHANK2.AS1|SHANK2.AS2		HOLD_REFERENCE_ID_COLLISION	NO
+GSE216907	A5	germ_cell	71	RP11.297L17.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	72	RBAKDN		1	HGNC:33770	RBAKDN	RBAKDN		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A5	germ_cell	73	MIR646HG		1	HGNC:27659	MIR646HG	C20orf197|MIR646HG		HOLD_REFERENCE_ID_COLLISION	NO
+GSE216907	A5	germ_cell	74	HAR1B		1	HGNC:33118	HAR1B	HAR1B		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A5	germ_cell	75	RP11.568N6.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	77	RP11.231D20.2		1	HGNC:55254	IKBKB-DT	RP11.231D20.2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A5	germ_cell	79	RP11.369E15.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	82	CCDC36		1	HGNC:27945	IHO1	CCDC36	IHO1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A5	germ_cell	84	RP11.818C3.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	85	ROPN1L.AS1		1	HGNC:39984	ROPN1L-AS1	ROPN1L.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A5	germ_cell	86	RP11.80B9.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	88	LINC01609		1	HGNC:51663	LINC01609	LINC01609		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A5	germ_cell	89	CTC.523E23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	90	MRGPRG.AS1		1	HGNC:26691	MRGPRG-AS1	MRGPRG.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A5	germ_cell	91	AC084082.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	92	RP11.259K15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	93	AC026471.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	95	RP11.29B9.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	germ_cell	100	LINC01551		1	HGNC:19828	LINC01551	LINC01551		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A5	somatic_stromal	11	WISP2		1	HGNC:12770	CCN5	WISP2	CCN5	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A5	somatic_stromal	37	RP11.767I20.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	somatic_stromal	70	HHIP.AS1		1	HGNC:44182	HHIP-AS1	HHIP.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A5	somatic_stromal	79	RP11.887P2.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	somatic_Sertoli	3	MIR202HG		1	HGNC:49402	MIR202HG	MIR202HG		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A5	somatic_Sertoli	9	LINC00684		1	HGNC:44268	FAM236A	LINC00684	FAM236A	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A5	somatic_Sertoli	10	SEPT14		1	HGNC:33280	SEPTIN14	SEPT14	SEPTIN14	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A5	somatic_Sertoli	58	DHH		1	HGNC:2865	DHH	DHH		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A5	somatic_Sertoli	73	RGAG1		1	HGNC:29245	RTL9	RGAG1	RTL9	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A5	somatic_Sertoli	92	CHRM3.AS2		1	HGNC:43725	CHRM3-AS2	CHRM3.AS2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A5	somatic_Sertoli	97	RP11.284H18.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A5	immune_myeloid	59	CXorf21		1	HGNC:25667	TASL	CXorf21	TASL	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A5	immune_myeloid	63	HLA.DQB1	HLA-DQB1	1	HGNC:4944	HLA-DQB1	HLA.DQB1	HLA-DQB1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A5	immune_myeloid	64	HLA.DQA1	HLA-DQA1	1	HGNC:4942	HLA-DQA1	HLA.DQA1	HLA-DQA1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A5	immune_myeloid	69	HLA.DMB	HLA-DMB	1	HGNC:4935	HLA-DMB	HLA.DMB	HLA-DMB	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A5	immune_myeloid	85	ITGB2.AS1		1	HGNC:44304	ITGB2-AS1	ITGB2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A5	vascular_endothelial	11	CXorf36		1	HGNC:25866	DIPK2B	CXorf36	DIPK2B	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A5	vascular_endothelial	23	PCAT19		1	HGNC:49593	PCAT19	PCAT19		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A5	vascular_endothelial	83	EFNB2		1	HGNC:3227	EFNB2	EFNB2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	elongating_late_spermatid	4	TEX36.AS1		1	HGNC:49500	TEX36-AS1	TEX36.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	elongating_late_spermatid	13	RP11.304L19.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	16	CTD.2006K23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	17	RP11.846C15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	22	AC007557.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	26	RP11.619L12.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	31	RP11.7M8.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	34	RP11.61J19.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	36	AATBC		1	HGNC:51526	AATBC	AATBC		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	elongating_late_spermatid	37	RP11.219E7.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	38	RP11.100N20.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	39	RP11.369E15.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	40	PRR7.AS1		1	HGNC:27961	PRR7-AS1	PRR7.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	elongating_late_spermatid	42	RP11.38C18.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	44	SLIT1.AS1		1	HGNC:51198	SLIT1-AS1	SLIT1.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	elongating_late_spermatid	46	LINC00606		1	HGNC:43931	LINC00606	LINC00606		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	elongating_late_spermatid	49	RP11.1338A24.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	51	RP11.168O16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	52	AC010649.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	53	AC011518.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	55	CDRT8		1	HGNC:14387	CDRT8	CDRT8		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	elongating_late_spermatid	59	ARHGAP26.AS1		1	HGNC:40792	ARHGAP26-AS1	ARHGAP26.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	elongating_late_spermatid	62	RP5.956O18.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	63	RP5.1002M8.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	64	AC007557.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	65	GTF3C2.AS1		1	HGNC:40269	GTF3C2-AS1	GTF3C2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	elongating_late_spermatid	67	RP11.768G7.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	68	LINC00919		1	HGNC:48610	LINC00919	LINC00919		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	elongating_late_spermatid	69	LINC01227		1	HGNC:49680	LINC01227	LINC01227		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	elongating_late_spermatid	73	RP11.156L14.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	75	ANO1.AS2		1	HGNC:33275	LINC02584	ANO1.AS2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	elongating_late_spermatid	77	RP11.158I23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	78	FGF14.AS1		1	HGNC:40237	FGF14-AS1	FGF14.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	elongating_late_spermatid	81	RP11.63A1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	83	AC079779.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	85	AC007557.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	86	RP4.584D14.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	90	FLJ27354		1	HGNC:53731	LRRC8C-DT	FLJ27354		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	elongating_late_spermatid	92	RP11.981G7.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	93	RP11.87C12.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	94	MIR193BHG		1	HGNC:51945	MIR193BHG	MIR193BHG		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	elongating_late_spermatid	95	CNTFR.AS1		1	HGNC:48712	CNTFR-AS1	CNTFR.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	elongating_late_spermatid	96	RP11.770E5.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	elongating_late_spermatid	97	FAM57A		1	HGNC:29646	TLCD3A	FAM57A	TLCD3A	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A7	elongating_late_spermatid	98	FAM99A		1	HGNC:32368	FAM99A	FAM99A		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	elongating_late_spermatid	99	RP11.810P12.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	3	RP11.171N4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	5	DPP10.AS3		1	HGNC:40939	DPP10-AS3	DPP10.AS3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	round_elongating_spermatid	8	RP11.26N15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	9	AC073628.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	13	ERVW.1	ERVW-1	1	HGNC:13525	ERVW-1	ERVW.1	ERVW-1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A7	round_elongating_spermatid	14	AP001048.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	16	RP11.101C21.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	17	CTB.181F24.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	19	RP11.876F14.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	20	RP11.254I22.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	21	LINC01628		1	HGNC:52259	LINC01628	LINC01628		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	round_elongating_spermatid	22	RP11.748C4.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	24	LINC01351		1	HGNC:50577	BRINP3-DT	LINC01351		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	round_elongating_spermatid	26	RP11.473M10.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	27	RP11.328K15.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	29	CTD.2170G1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	30	RP11.379I19.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	31	RP11.10A14.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	36	LINC00703		1	HGNC:44677	LINC00703	LINC00703		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	round_elongating_spermatid	37	AY269186.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	38	RP11.95M15.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	39	MLIP.AS1		1	HGNC:40963	MLIP-AS1	MLIP.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	round_elongating_spermatid	40	RP11.610J23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	42	RP11.734K21.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	43	RP11.626P14.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	44	LINC01505		1	HGNC:51186	LINC01505	LINC01505		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	round_elongating_spermatid	45	RP11.272J7.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	47	RP11.99L13.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	49	RP11.526A4.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	51	RP11.411B10.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	53	FYB		1	HGNC:4036	FYB1	FYB	FYB1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A7	round_elongating_spermatid	55	RP11.955H22.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	59	RP11.548M13.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	62	RP11.5P22.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	63	RP11.797E24.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	64	RP11.395P13.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	65	RP4.650F12.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	66	RP11.480O10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	67	AC016909.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	68	LINC00560		1	HGNC:42768	LINC00433	LINC00433|LINC00560		HOLD_REFERENCE_ID_COLLISION	NO
+GSE216907	A7	round_elongating_spermatid	69	LINC01531		1	HGNC:51270	LINC01531	LINC01531		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	round_elongating_spermatid	70	C6orf229		1	HGNC:49394	ARMH2	C6orf229	ARMH2	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A7	round_elongating_spermatid	71	RP11.90C4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	73	RP11.169N13.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	76	RP11.99L13.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	77	RP11.451L19.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	78	RP5.827L5.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	79	CTC.459M5.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	81	RP11.70F11.8		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	84	RP11.2C7.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	85	LINC00376		1	HGNC:42701	LINC00376	LINC00376		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	round_elongating_spermatid	86	RP11.157B13.7		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	89	RP11.437J2.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	90	RP11.297L17.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	91	RP11.537A6.9		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	92	RP11.495P10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	94	HMMR.AS1		1	HGNC:49149	HMMR-AS1	HMMR.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	round_elongating_spermatid	98	AC104777.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	round_elongating_spermatid	99	AC068538.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	10	RP11.287D1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	19	OGFR.AS1		1	HGNC:40724	OGFR-AS1	OGFR.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	28	AIM1		1	HGNC:356	CRYBG1	AIM1	CRYBG1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	30	LINC00114		1	HGNC:1265	LINC00114	LINC00114		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	37	LINC00479		1	HGNC:19727	LINC00479	LINC00479		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	47	MRGPRG.AS1		1	HGNC:26691	MRGPRG-AS1	MRGPRG.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	48	RP11.374M1.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	50	RP11.395B7.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	56	RP4.533D7.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	57	RP4.555D20.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	59	RP11.760D2.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	62	LINC01516		1	HGNC:51211	LINC01516	LINC01516		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	67	LINC00588		1	HGNC:24494	LINC00588	LINC00588		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	69	CTD.2534I21.8		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	71	LINC01358		1	HGNC:49450	JUN-DT	LINC01135|LINC01358		HOLD_REFERENCE_ID_COLLISION	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	73	JHDM1D.AS1		1	HGNC:48959	KDM7A-DT	JHDM1D.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	84	RP1.18D14.7		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	93	RP1.140K8.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	94	RP11.160N1.10		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	97	CTD.2314G24.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	spermatid_flagellar_germ_cell	99	GS1.18A18.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	9	CTC.523E23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	14	RP11.620J15.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	15	RP11.217B1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	16	POM121L7		1	HGNC:35444	POM121L7P	POM121L7	POM121L7P	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	21	KB.1592A4.15		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	22	RP11.403N16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	27	ERICH3.AS1		1	HGNC:41093	ERICH3-AS1	ERICH3.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	33	RP11.646J21.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	35	HIST1H2AA		1	HGNC:18729	H2AC1	HIST1H2AA	H2AC1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	36	AF131216.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	38	RP11.663P9.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	43	RP11.703C10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	44	RP11.521O16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	47	LINC00964		1	HGNC:27226	LINC00964	LINC00964		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	49	CTC.338M12.5		1	HGNC:56031	TRIM7-AS2	CTC.338M12.5		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	50	RP11.588L15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	51	RP11.713M15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	52	RP11.755F10.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	53	LINC00898		1	HGNC:48581	LINC00898	LINC00898		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	54	RP1.191J18.66		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	56	RP11.404F10.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	59	RP11.46H11.12		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	60	RP11.390F4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	61	LINC01123		1	HGNC:49269	LINC01123	LINC01123		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	63	RP11.702F3.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	65	AC009133.12		1	HGNC:56029	MVP-DT	AC009133.12		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	67	RP11.299H22.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	68	ARIH2OS		1	HGNC:34425	ARIH2OS	ARIH2OS		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	70	CTC.523E23.5		1	HGNC:56003	LINC02965	CTC.523E23.5		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	72	RP11.318A15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	73	RP11.386I8.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	74	AC007383.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	77	RP11.293A21.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	78	RP1.40E16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	79	AC021021.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	80	TMEM99		1	HGNC:28305	KRT10-AS1	TMEM99	KRT10-AS1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	81	AF067845.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	86	LINC00615		1	HGNC:26343	LINC00615	LINC00615		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	87	RP1.37N7.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	90	H2AFZ		1	HGNC:4741	H2AZ1	H2AFZ	H2AZ1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	93	AJ011932.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	94	RP11.356I2.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	97	AC084082.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_postmeiotic_transition_germ_cell	99	RP11.4C20.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	spermatogonia_early_germ_cell	20	LINC01511		1	HGNC:51200	LINC01511	LINC01511		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	spermatogonia_early_germ_cell	66	RP11.161M6.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	spermatogonia_early_germ_cell	83	C16orf59		1	HGNC:25849	TEDC2	C16orf59	TEDC2	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A7	meiotic_spermatocyte	8	RP13.347D8.7		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_spermatocyte	10	LINC01120		1	HGNC:49265	LINC01120	LINC01120		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	meiotic_spermatocyte	17	C19orf57		1	HGNC:28153	BRME1	C19orf57	BRME1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A7	meiotic_spermatocyte	26	HIST1H4C		1	HGNC:4787	H4C3	HIST1H4C	H4C3	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A7	meiotic_spermatocyte	28	MMP25.AS1		1	HGNC:51372	MMP25-AS1	MMP25.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	meiotic_spermatocyte	36	HOXB.AS1		1	HGNC:43744	HOXB-AS1	HOXB.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	meiotic_spermatocyte	48	UBR5.AS1		1	HGNC:51661	UBR5-DT	UBR5.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	meiotic_spermatocyte	53	RP11.1C8.7		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_spermatocyte	55	HOTAIR		1	HGNC:33510	HOTAIR	HOTAIR		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE216907	A7	meiotic_spermatocyte	57	RP11.353N14.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_spermatocyte	59	BHMG1		1	HGNC:44318	MEIOSIN	BHMG1	MEIOSIN	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A7	meiotic_spermatocyte	67	FAM105A		1	HGNC:25629	OTULINL	FAM105A	OTULINL	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE216907	A7	meiotic_spermatocyte	75	RP11.422P24.12		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_spermatocyte	82	U82695.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE216907	A7	meiotic_spermatocyte	92	H1F0		1	HGNC:4714	H1-0	H1F0	H1-0	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_major	germ_cell	1	GAGE13		1	HGNC:29081	GAGE13	GAGE13		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	6	PRAP1		1	HGNC:23304	PRAP1	PRAP1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	7	RP11.171N4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	germ_cell	8	C18orf63		1	HGNC:40037	C18orf63	C18orf63		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	11	RAD51AP2		1	HGNC:34417	RAD51AP2	RAD51AP2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	17	CT47B1		1	HGNC:33293	CT47B1	CT47B1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	19	GAGE1		1	HGNC:4098	GAGE1	GAGE1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	26	RP11.844P9.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	germ_cell	29	AP001048.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	germ_cell	30	VCX2		1	HGNC:18158	VCX2	VCX2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	33	RP11.90C4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	germ_cell	35	GAGE2A		1	HGNC:4099	GAGE2A	GAGE2A		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	37	C19orf84		1	HGNC:27112	C19orf84	C19orf84		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	38	LINC01511		1	HGNC:51200	LINC01511	LINC01511		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	44	RP11.397C12.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	germ_cell	47	RP11.395P13.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	germ_cell	49	MAGEA3		1	HGNC:6801	MAGEA3	MAGEA3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	53	U82695.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	germ_cell	58	LINC00442		1	HGNC:42779	LINC00442	LINC00442		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	59	XX.FW81066F1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	germ_cell	61	LINC01120		1	HGNC:49265	LINC01120	LINC01120		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	62	ZGLP1		1	HGNC:37245	ZGLP1	ZGLP1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	63	AY269186.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	germ_cell	67	CTC.523E23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	germ_cell	69	RP11.458K10.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	germ_cell	72	ERVW.1	ERVW-1	1	HGNC:13525	ERVW-1	ERVW.1	ERVW-1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_major	germ_cell	77	SPDYE5		1	HGNC:35464	SPDYE5	SPDYE5		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	82	AF067845.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	germ_cell	83	VCX		1	HGNC:12667	VCX	VCX		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	84	RP11.161I10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	germ_cell	86	POM121L7		1	HGNC:35444	POM121L7P	POM121L7		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	87	RP11.301G19.1		1	HGNC:39055	ERVH-3	RP11.301G19.1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	89	AF178030.2		1	HGNC:56224	TRPS1-AS1	AF178030.2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	90	HBA1		1	HGNC:4823	HBA1	HBA1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	93	VCX3A		1	HGNC:18159	VCX3A	VCX3A		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	95	LINC01351		1	HGNC:50577	BRINP3-DT	LINC01351		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	germ_cell	99	CTD.2006O16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	immune_lymphoid	34	TRGC2		1	HGNC:12276	TRGC2	TRGC2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	immune_lymphoid	44	TRAC		1	HGNC:12029	TRAC	TRAC		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	immune_lymphoid	61	LINC00152		1	HGNC:28717	CYTOR	LINC00152		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	immune_lymphoid	64	TRBC2		1	HGNC:12157	TRBC2	TRBC2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	immune_lymphoid	94	HLA.F	HLA-F	1	HGNC:4963	HLA-F	HLA.F	HLA-F	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_major	immune_mast	2	RP11.354E11.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	immune_mast	3	TPSAB1		1	HGNC:12019	TPSAB1	TPSAB1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	immune_myeloid	21	HLA.DRB1	HLA-DRB1	1	HGNC:4948	HLA-DRB1	HLA.DRB1	HLA-DRB1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_major	immune_myeloid	26	HLA.DOA	HLA-DOA	1	HGNC:4936	HLA-DOA	HLA.DOA	HLA-DOA	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_major	immune_myeloid	35	FCGR1B		1	HGNC:3614	FCGR1BP	FCGR1B		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	immune_myeloid	56	HLA.DQA1	HLA-DQA1	1	HGNC:4942	HLA-DQA1	HLA.DQA1	HLA-DQA1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_major	immune_myeloid	59	RP11.386I14.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	immune_myeloid	64	CCL4L2		1	HGNC:24066	CCL4L2	CCL4L2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	immune_myeloid	65	HLA.DPB1	HLA-DPB1	1	HGNC:4940	HLA-DPB1	HLA.DPB1	HLA-DPB1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_major	immune_myeloid	69	HLA.DMA	HLA-DMA	1	HGNC:4934	HLA-DMA	HLA.DMA	HLA-DMA	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_major	immune_myeloid	70	MS4A7		1	HGNC:13371|HGNC:13378	MS4A4A|MS4A7		MS4A4A|MS4A8	HOLD_MULTIPLE_HGNC_SOURCE_IDS	NO
+GSE45885	historical_major	immune_myeloid	74	FCGR1A		1	HGNC:3613	FCGR1A	FCGR1A		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	immune_myeloid	75	HLA.DPA1	HLA-DPA1	1	HGNC:4938	HLA-DPA1	HLA.DPA1	HLA-DPA1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_major	immune_myeloid	86	HLA.DMB	HLA-DMB	1	HGNC:4935	HLA-DMB	HLA.DMB	HLA-DMB	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_major	immune_myeloid	96	HLA.DRA	HLA-DRA	1	HGNC:4947	HLA-DRA	HLA.DRA	HLA-DRA	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_major	somatic_Leydig	33	AC104654.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	somatic_Leydig	51	LINC01497		1	HGNC:51163	LINC01497	LINC01497		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_Leydig	99	EIF4EBP3		1	HGNC:3290	EIF4EBP3	EIF4EBP3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_Sertoli	1	LINC00684		1	HGNC:44268	FAM236A	LINC00684		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_Sertoli	6	NKX2.8	NKX2-8	1	HGNC:16364	NKX2-8	NKX2.8	NKX2-8	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_major	somatic_Sertoli	13	SMIM1		1	HGNC:44204	SMIM1	SMIM1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_Sertoli	15	MTRNR2L1		1	HGNC:37155	MTRNR2L1	MTRNR2L1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_Sertoli	27	C4orf48		1	HGNC:34437	NICOL1	C4orf48		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_Sertoli	42	MAGEB1		1	HGNC:6808	MAGEB1	MAGEB1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_Sertoli	48	RP11.14N7.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	somatic_Sertoli	51	TRPC5OS		1	HGNC:40593	TRPC5OS	TRPC5OS		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_Sertoli	60	RP5.862P8.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_major	somatic_Sertoli	64	MTHFS		1	HGNC:7437	MTHFS	MTHFS		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_Sertoli	97	EPPIN		1	HGNC:15932	EPPIN	EPPIN		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_Sertoli	99	GPR37		1	HGNC:4494	GPR37	GPR37		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_mixed	5	LINC00844		1	HGNC:45031	LINC00844	LINC00844		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_mixed	6	XIST		1	HGNC:12810	XIST	XIST		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_mixed	8	RPL36A		1	HGNC:10346|HGNC:10359	RPL36A|RPL36AL		RPL36AL	HOLD_MULTIPLE_HGNC_SOURCE_IDS	NO
+GSE45885	historical_major	somatic_mixed	15	ANG		1	HGNC:483	ANG	ANG		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_mixed	16	TBX2.AS1		1	HGNC:50355	TBX2-AS1	TBX2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_mixed	23	RPS10		1	HGNC:10383	RPS10	RPS10		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_mixed	25	RPS26		1	HGNC:10414	RPS26	RPS26		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_mixed	29	SNHG9		1	HGNC:33102	SNHG9	SNHG9		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_mixed	39	IGF2		1	HGNC:5466	IGF2	IGF2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_mixed	54	PIR		1	HGNC:30048	PIR	PIR		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_mixed	65	RAB34		1	HGNC:16519	RAB34	RAB34	NARR	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_major	somatic_mixed	70	MMP23B		1	HGNC:7171	MMP23B	MMP23B		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_mixed	82	TMEM256		1	HGNC:28618	TMEM256	TMEM256		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_mixed	84	C18orf32		1	HGNC:31690	C18orf32	C18orf32		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_stromal	32	MMP23B		1	HGNC:7171	MMP23B	MMP23B		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	somatic_stromal	88	NEURL1B		1	HGNC:35422	NEURL1B	NEURL1B		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	vascular_endothelial	1	ECSCR		1	HGNC:35454	ECSCR	ECSCR		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	vascular_endothelial	19	CCL14		1	HGNC:10612	CCL14	CCL14|SCYL2	SCYL2	HOLD_REFERENCE_ID_COLLISION	NO
+GSE45885	historical_major	vascular_endothelial	50	PCAT19		1	HGNC:49593	PCAT19	PCAT19		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	vascular_endothelial	62	GIMAP1		1	HGNC:23237	GIMAP1	GIMAP1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	vascular_endothelial	65	SENCR		1	HGNC:44177	SENCR	SENCR		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	vascular_endothelial	70	C10orf128		1	HGNC:27274	TMEM273	C10orf128		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	vascular_endothelial	79	ADM5		1	HGNC:27293	ADM5	ADM5		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	vascular_endothelial	85	SULT1A3		1	HGNC:11455	SULT1A3	SULT1A3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	vascular_endothelial	95	SERTAD4.AS1		1	HGNC:32019	SERTAD4-AS1	SERTAD4.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	vascular_mural_stromal	74	HSPB2		1	HGNC:5247	HSPB2	HSPB2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	vascular_mural_stromal	76	TBX2.AS1		1	HGNC:50355	TBX2-AS1	TBX2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_major	vascular_mural_stromal	89	KLHL23		1	HGNC:27506	KLHL23	KLHL23		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	AZFa_enriched_fibroblast_ECM_stromal	25	MMP23B		1	HGNC:7171	MMP23B	MMP23B		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	AZFa_enriched_fibroblast_ECM_stromal	28	LINC00844		1	HGNC:45031	LINC00844	LINC00844		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	AZFa_enriched_fibroblast_ECM_stromal	30	HHIP.AS1		1	HGNC:44182	HHIP-AS1	HHIP.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	AZFa_enriched_fibroblast_ECM_stromal	46	AC090498.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	AZFa_enriched_fibroblast_ECM_stromal	49	PIR		1	HGNC:30048	PIR	PIR		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	AZFa_enriched_peritubular_fibroblast_stromal	7	MMP23B		1	HGNC:7171	MMP23B	MMP23B		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	AZFa_enriched_peritubular_fibroblast_stromal	26	METTL12		1	HGNC:33113	CSKMT	METTL12		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	AZFa_enriched_peritubular_fibroblast_stromal	32	NR2F2.AS1		1	HGNC:44222	NR2F2-AS1	NR2F2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	AZFa_enriched_peritubular_fibroblast_stromal	36	RAB34		1	HGNC:16519	RAB34	RAB34	NARR	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_refined	AZFa_enriched_peritubular_fibroblast_stromal	41	TAX1BP3		1	HGNC:30684	TAX1BP3	TAX1BP3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	KS_enriched_fibroblast_stromal_Leydig_Sertoli_mixed	5	LINC00844		1	HGNC:45031	LINC00844	LINC00844		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	KS_enriched_fibroblast_stromal_Leydig_Sertoli_mixed	6	XIST		1	HGNC:12810	XIST	XIST		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	KS_enriched_fibroblast_stromal_Leydig_Sertoli_mixed	8	RPL36A		1	HGNC:10346|HGNC:10359	RPL36A|RPL36AL		RPL36AL	HOLD_MULTIPLE_HGNC_SOURCE_IDS	NO
+GSE45885	historical_refined	KS_enriched_fibroblast_stromal_Leydig_Sertoli_mixed	15	ANG		1	HGNC:483	ANG	ANG		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	KS_enriched_fibroblast_stromal_Leydig_Sertoli_mixed	16	TBX2.AS1		1	HGNC:50355	TBX2-AS1	TBX2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	KS_enriched_fibroblast_stromal_Leydig_Sertoli_mixed	23	RPS10		1	HGNC:10383	RPS10	RPS10		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	KS_enriched_fibroblast_stromal_Leydig_Sertoli_mixed	25	RPS26		1	HGNC:10414	RPS26	RPS26		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	KS_enriched_fibroblast_stromal_Leydig_Sertoli_mixed	29	SNHG9		1	HGNC:33102	SNHG9	SNHG9		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	KS_enriched_fibroblast_stromal_Leydig_Sertoli_mixed	39	IGF2		1	HGNC:5466	IGF2	IGF2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	Leydig_cell	33	AC104654.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	Sertoli_cell_like	8	MTRNR2L1		1	HGNC:37155	MTRNR2L1	MTRNR2L1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	Sertoli_cell_like	29	MAGEB1		1	HGNC:6808	MAGEB1	MAGEB1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	Sertoli_cell_like	35	TRPC5OS		1	HGNC:40593	TRPC5OS	TRPC5OS		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	Sertoli_cell_like	43	RP5.862P8.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	Sertoli_or_testicular_epithelial_secretory	1	LINC00684		1	HGNC:44268	FAM236A	LINC00684		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	Sertoli_or_testicular_epithelial_secretory	4	NKX2.8	NKX2-8	1	HGNC:16364	NKX2-8	NKX2.8	NKX2-8	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_refined	Sertoli_or_testicular_epithelial_secretory	7	SMIM1		1	HGNC:44204	SMIM1	SMIM1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	Sertoli_or_testicular_epithelial_secretory	10	C4orf48		1	HGNC:34437	NICOL1	C4orf48		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	Sertoli_or_testicular_epithelial_secretory	15	RP11.14N7.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	Sertoli_or_testicular_epithelial_secretory	19	MTHFS		1	HGNC:7437	MTHFS	MTHFS		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	Sertoli_or_testicular_epithelial_secretory	23	EPPIN		1	HGNC:15932	EPPIN	EPPIN		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	Sertoli_or_testicular_epithelial_secretory	39	COX16		1	HGNC:20213	COX16	COX16		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	Sertoli_or_testicular_epithelial_secretory	40	RP11.277P12.20		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	T_NK_cell	34	TRGC2		1	HGNC:12276	TRGC2	TRGC2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	T_NK_cell	44	TRAC		1	HGNC:12029	TRAC	TRAC		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	elongating_late_spermatid	2	LINC00442		1	HGNC:42779	LINC00442	LINC00442		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	elongating_late_spermatid	13	RP11.73O6.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	elongating_late_spermatid	14	RP11.805I24.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	elongating_late_spermatid	18	AC007557.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	elongating_late_spermatid	30	RP5.956O18.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	elongating_late_spermatid	31	SRRM5		1	HGNC:37248	SRRM5	SRRM5		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	elongating_late_spermatid	33	RP11.168O16.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	elongating_late_spermatid	38	RP11.219E7.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	elongating_late_spermatid	42	RP11.1277A3.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	elongating_late_spermatid	43	AC006946.15		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	elongating_late_spermatid	44	RP11.846C15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	elongating_late_spermatid	46	LINC00700		1	HGNC:27422	LINC00700	LINC00700		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	elongating_late_spermatid	49	RP11.505K9.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	endothelial_cell	1	ECSCR		1	HGNC:35454	ECSCR	ECSCR		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	endothelial_cell	19	CCL14		1	HGNC:10612	CCL14	CCL14|SCYL2	SCYL2	HOLD_REFERENCE_ID_COLLISION	NO
+GSE45885	historical_refined	endothelial_cell	50	PCAT19		1	HGNC:49593	PCAT19	PCAT19		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	fibroblast_ECM_stromal	21	NEURL1B		1	HGNC:35422	NEURL1B	NEURL1B		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	fibroblast_stromal	20	NBL1		1	HGNC:7650	NBL1	NBL1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	inflammatory_macrophage_monocyte	15	HLA.DOA	HLA-DOA	1	HGNC:4936	HLA-DOA	HLA.DOA	HLA-DOA	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_refined	inflammatory_macrophage_monocyte	41	MS4A7		1	HGNC:13371|HGNC:13378	MS4A4A|MS4A7		MS4A4A|MS4A8	HOLD_MULTIPLE_HGNC_SOURCE_IDS	NO
+GSE45885	historical_refined	inflammatory_macrophage_monocyte	50	HLA.DMB	HLA-DMB	1	HGNC:4935	HLA-DMB	HLA.DMB	HLA-DMB	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_refined	late_spermatid	3	RP11.322N21.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	4	CCDC179		1	HGNC:44653	CCDC179	CCDC179		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	late_spermatid	5	RP11.599B13.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	6	CTD.2647E9.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	7	NPIPB7		1	HGNC:33832	NPIPB7	NPIPB7		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	late_spermatid	8	FGF14.AS1		1	HGNC:40237	FGF14-AS1	FGF14.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	late_spermatid	9	CTD.2196E14.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	11	RP11.158M2.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	13	RP11.288L9.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	14	CSNK1G2.AS1	CSNK1G2-AS1	1	HGNC:28604	CSNK1G2-AS1	CSNK1G2.AS1	CSNK1G2-AS1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_refined	late_spermatid	15	TRBV7.3		1	HGNC:12237	TRBV7-3	TRBV7.3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	late_spermatid	16	RP11.53L24.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	17	RP11.554L12.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	18	CTD.2050I18.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	19	IQCF6		1	HGNC:35158	IQCF6	IQCF6		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	late_spermatid	21	RP11.62G11.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	22	CBY3		1	HGNC:33278	CBY3	CBY3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	late_spermatid	24	LINC00919		1	HGNC:48610	LINC00919	LINC00919		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	late_spermatid	25	RP11.38C18.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	26	CTD.2647L4.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	28	RP5.1002M8.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	29	RP11.483P21.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	30	SLIT1.AS1		1	HGNC:51198	SLIT1-AS1	SLIT1.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	late_spermatid	31	AC007557.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	33	RP11.600L4.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	36	RP11.421P23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	37	AC007795.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	38	RP11.180C1.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	39	RP11.158I23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	40	TEX36.AS1		1	HGNC:49500	TEX36-AS1	TEX36.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	late_spermatid	43	RP11.67C2.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	44	RP11.544A12.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	45	RP11.21B23.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	47	RP11.385M4.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	48	AC004623.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	late_spermatid	49	IQCJ		1	HGNC:32406	IQCJ	IQCJ		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	late_spermatid	50	RP11.168L7.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	macrophage	10	HLA.DRB1	HLA-DRB1	1	HGNC:4948	HLA-DRB1	HLA.DRB1	HLA-DRB1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_refined	macrophage	16	FCGR1B		1	HGNC:3614	FCGR1BP	FCGR1B		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	macrophage	23	HLA.DQA1	HLA-DQA1	1	HGNC:4942	HLA-DQA1	HLA.DQA1	HLA-DQA1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_refined	macrophage	24	RP11.386I14.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	macrophage	26	CCL4L2		1	HGNC:24066	CCL4L2	CCL4L2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	macrophage	27	HLA.DPB1	HLA-DPB1	1	HGNC:4940	HLA-DPB1	HLA.DPB1	HLA-DPB1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_refined	macrophage	29	HLA.DMA	HLA-DMA	1	HGNC:4934	HLA-DMA	HLA.DMA	HLA-DMA	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_refined	macrophage	31	FCGR1A		1	HGNC:3613	FCGR1A	FCGR1A		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	macrophage	32	HLA.DPA1	HLA-DPA1	1	HGNC:4938	HLA-DPA1	HLA.DPA1	HLA-DPA1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_refined	macrophage	42	HLA.DRA	HLA-DRA	1	HGNC:4947	HLA-DRA	HLA.DRA	HLA-DRA	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_refined	macrophage	48	HLA.DQB1	HLA-DQB1	1	HGNC:4944	HLA-DQB1	HLA.DQB1	HLA-DQB1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_refined	macrophage	50	MS4A7		1	HGNC:13371|HGNC:13378	MS4A4A|MS4A7		MS4A4A|MS4A8	HOLD_MULTIPLE_HGNC_SOURCE_IDS	NO
+GSE45885	historical_refined	mast_cell	2	RP11.354E11.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	mast_cell	3	TPSAB1		1	HGNC:12019	TPSAB1	TPSAB1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	1	RP11.301G19.1		1	HGNC:39055	ERVH-3	RP11.301G19.1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	3	OVOS2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	5	RP11.703C10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	8	FAM95C		1	HGNC:45272	FAM95C	FAM95C		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	9	RP11.403N16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	11	ERICH3.AS1		1	HGNC:41093	ERICH3-AS1	ERICH3.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	12	RP11.360P21.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	13	AC004906.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	17	RP11.168E17.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	19	RP11.46H11.12		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	20	CTD.2015H6.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	21	RP11.268P4.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	22	AC013733.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	23	RP11.753D20.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	24	RP11.386I8.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	25	TCP10		1	HGNC:11656	TCP10L3	TCP10		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	26	CACTIN.AS1	CACTIN-AS1	1	HGNC:31391	CACTIN-AS1	CACTIN.AS1	CACTIN-AS1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	29	RP11.805I24.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	32	RP11.663P9.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	34	RP11.4C20.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	35	RP11.217B1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	36	LINC01070		1	HGNC:49110	LINC01070	LINC01070		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	37	RP1.117P20.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	41	SERPINE3		1	HGNC:24774	SERPINE3	SERPINE3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	42	RP11.844P9.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	43	RP11.142G1.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	44	RP11.702F3.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	45	RP11.126O1.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	46	AC005301.8		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	48	RP5.899B16.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_germ_cell	49	ANKRD20A1		1	HGNC:23665	ANKRD20A1	ANKRD20A1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	1	CTC.523E23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	2	AF067845.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	3	POM121L7		1	HGNC:35444	POM121L7P	POM121L7		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	7	KB.1592A4.15		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	10	RP11.299H22.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	13	LINC00837		1	HGNC:27436	LINC00837	LINC00837		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	14	CTD.2008P7.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	16	CTC.523E23.5		1	HGNC:56003	LINC02965	CTC.523E23.5		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	17	CTD.2081C10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	19	LINC00930		1	HGNC:48620	LINC00930	LINC00930		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	21	RP11.713M15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	23	FAM225A		1	HGNC:27855	FAM225A	FAM225A		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	26	DGCR9		1	HGNC:16757	DGCR5	DGCR5|DGCR9	DGCR5	HOLD_REFERENCE_ID_COLLISION	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	28	LINC01022		1	HGNC:48998	LINC01022	LINC01022		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	30	RP11.753D20.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	31	LINC00964		1	HGNC:27226	LINC00964	LINC00964		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	32	FAM225B		1	HGNC:21865	FAM225B	FAM225B		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	33	RP11.755F10.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	34	RP11.403N16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	35	RP3.468B3.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	37	RP1.37N7.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	39	RP11.335L23.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	42	POTEC		1	HGNC:33894	POTEC	POTEC		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	43	RP11.404F10.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	45	RP11.65L19.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_postmeiotic_transition_germ_cell	50	LINC00865		1	HGNC:45170	LINC00865	LINC00865|LINC01374		HOLD_REFERENCE_ID_COLLISION	NO
+GSE45885	historical_refined	meiotic_spermatocyte	2	PRAP1		1	HGNC:23304	PRAP1	PRAP1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_spermatocyte	3	C18orf63		1	HGNC:40037	C18orf63	C18orf63		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_spermatocyte	4	RAD51AP2		1	HGNC:34417	RAD51AP2	RAD51AP2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_spermatocyte	7	CT47B1		1	HGNC:33293	CT47B1	CT47B1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_spermatocyte	9	RP11.844P9.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_spermatocyte	11	VCX2		1	HGNC:18158	VCX2	VCX2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_spermatocyte	19	U82695.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_spermatocyte	23	LINC01120		1	HGNC:49265	LINC01120	LINC01120		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_spermatocyte	30	VCX		1	HGNC:12667	VCX	VCX		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_spermatocyte	31	VCX3A		1	HGNC:18159	VCX3A	VCX3A		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	meiotic_spermatocyte	35	RP13.347D8.7		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_spermatocyte	42	RP3.468B3.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	meiotic_spermatocyte	44	CTD.2036P10.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	peritubular_myoid_contractile_stromal	34	MMP23B		1	HGNC:7171	MMP23B	MMP23B		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	peritubular_myoid_smooth_muscle	37	HSPB2		1	HGNC:5247	HSPB2	HSPB2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	peritubular_myoid_smooth_muscle	38	TBX2.AS1		1	HGNC:50355	TBX2-AS1	TBX2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	1	RP11.458K10.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	3	RP11.730G20.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	4	PCAT2		1	HGNC:45089	PCAT2	PCAT2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	5	AC073628.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	6	RP11.307O10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	7	RP11.20L19.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	9	RP1.45I4.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	11	RP11.297M9.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	12	LINC00254		1	HGNC:14160	LINC00254	LINC00254		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	14	TMEM191C		1	HGNC:33601	TMEM191C	TMEM191C		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	15	AC016644.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	18	AC015971.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	19	RP11.796I2.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	20	CTC.436P18.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	22	AC105339.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	23	RP11.665J16.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	26	RP11.324J13.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	27	RP11.413G15.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	28	XIRP2.AS1		1	HGNC:40679	XIRP2-AS1	XIRP2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	30	RP11.781A6.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	31	RP11.58O3.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	33	RP11.617I14.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	34	RP11.383M4.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	35	RP5.855F14.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	36	RP11.462P6.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	37	RP11.463D19.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	38	RP11.366L20.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	39	CAPN3		1	HGNC:1480	CAPN3	CAPN3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	40	RP11.342A1.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	41	AC091770.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	42	RP11.102C16.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	43	RP11.344L13.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	44	RP11.839G9.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	45	RP11.349E4.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	46	AC007461.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	47	RP11.806J6.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	48	RP11.124I4.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	49	JARID2.AS1		1	HGNC:40314	JARID2-AS1	JARID2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	postmeiotic_round_spermatid	50	AC010967.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	postmeiotic_spermatid_biased_germ_cell	1	GAGE13		1	HGNC:29081	GAGE13	GAGE13		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	postmeiotic_spermatid_biased_germ_cell	7	GAGE1		1	HGNC:4098	GAGE1	GAGE1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	postmeiotic_spermatid_biased_germ_cell	13	GAGE2A		1	HGNC:4099	GAGE2A	GAGE2A		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	postmeiotic_spermatid_biased_germ_cell	15	LINC01511		1	HGNC:51200	LINC01511	LINC01511		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	postmeiotic_spermatid_biased_germ_cell	20	MAGEA3		1	HGNC:6801	MAGEA3	MAGEA3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	postmeiotic_spermatid_biased_germ_cell	24	ZGLP1		1	HGNC:37245	ZGLP1	ZGLP1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	postmeiotic_spermatid_biased_germ_cell	36	VCX2		1	HGNC:18158	VCX2	VCX2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	postmeiotic_spermatid_biased_germ_cell	43	VCX3A		1	HGNC:18159	VCX3A	VCX3A		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_elongating_spermatid	1	RP11.171N4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	2	AP001048.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	4	XX.FW81066F1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	5	ERVW.1	ERVW-1	1	HGNC:13525	ERVW-1	ERVW.1	ERVW-1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_refined	round_elongating_spermatid	6	RP11.114O8.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	8	CTD.2010I22.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	9	RP11.26N15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	10	AC009411.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	13	C16orf96		1	HGNC:40031	C16orf96	C16orf96		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_elongating_spermatid	14	IQCA1L		1	HGNC:22831	DRC11L	IQCA1L		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_elongating_spermatid	15	RP4.650F12.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	16	RP11.119J18.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	19	RP11.394A14.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	21	AC104777.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	23	RP11.374P20.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	30	RGPD4		1	HGNC:32417	RGPD4	RGPD4		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_elongating_spermatid	31	RP11.70F11.8		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	32	DOCK4.AS1		1	HGNC:40876	DOCK4-AS1	DOCK4.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_elongating_spermatid	33	RP13.884E18.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	34	IL12A.AS1		1	HGNC:49094	IL12A-AS1	IL12A.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_elongating_spermatid	36	RP11.298H24.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	39	RP11.12L8.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	40	RP11.353N4.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	41	RP11.665I14.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	42	RP11.526A4.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	43	AC005324.7		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	44	RP11.114J13.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	45	RP11.223P11.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	46	TTC34		1	HGNC:34297	TTC34	TTC34		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_elongating_spermatid	47	RP11.548M13.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_elongating_spermatid	48	DIAPH3.AS2		1	HGNC:39916	DIAPH3-AS2	DIAPH3.AS2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_elongating_spermatid	49	FAM205A		1	HGNC:41911	SPATA31F1	FAM205A		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_elongating_spermatid	50	RP11.473M10.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	1	HBA1		1	HGNC:4823	HBA1	HBA1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	6	LVCAT1		1	HGNC:53418	LINC02475	LVCAT1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	7	RP5.1023B21.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	12	LINC00911		1	HGNC:48596	LINC00911	LINC00911		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	13	TEX40		1	HGNC:19231	CATSPERZ	TEX40		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	14	OVOS2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	18	RP11.1223D19.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	19	CTD.2538C1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	23	KRBOX1		1	HGNC:38708	KRABD1	KRBOX1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	24	RP11.620J15.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	27	LINC01191		1	HGNC:49595	LINC01191	LINC01191		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	30	RGMB.AS1		1	HGNC:48666	RGMB-AS1	RGMB.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	33	RP11.231D20.2		1	HGNC:55254	IKBKB-DT	RP11.231D20.2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	36	RP11.390F4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	37	RP11.80F22.15		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	39	AC005754.7		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	40	ZNF793.AS1		1	HGNC:51303	ZNF793-AS1	ZNF793.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	42	LINC00882		1	HGNC:48568	LINC00882	LINC00882		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	44	SYCE3		1	HGNC:35245	SYCE3	SYCE3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	47	APITD1		1	HGNC:23163	CENPS	APITD1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	48	CH17.140K24.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_late_spermatid_with_erythroid_signal	50	RP11.705C15.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	1	RP11.90C4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	2	RP11.397C12.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	3	RP11.395P13.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	4	AY269186.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	6	RP11.161I10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	7	AF178030.2		1	HGNC:56224	TRPS1-AS1	AF178030.2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid	8	LINC01351		1	HGNC:50577	BRINP3-DT	LINC01351		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid	9	CTD.2006O16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	10	RP11.480O10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	11	RP11.5P22.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	12	AC138647.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	13	RP11.100M12.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	14	RP1.149C7.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	16	AC005592.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	17	RP11.718B12.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	18	RP11.488L1.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	19	RP11.156K13.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	20	RP11.340A13.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	21	LINC00703		1	HGNC:44677	LINC00703	LINC00703		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid	22	LINC01100		1	HGNC:49224	LINC01100	LINC01100		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid	23	MLIP.AS1		1	HGNC:40963	MLIP-AS1	MLIP.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid	25	RP11.252M21.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	26	DPP10.AS3		1	HGNC:40939	DPP10-AS3	DPP10.AS3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid	27	AC092687.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	28	RP11.354H21.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	29	AC118653.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	30	AC104781.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	31	RP11.612A1.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	32	CTD.2525I3.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	33	RP11.537A6.9		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	34	RP11.543A18.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	35	RP11.216N14.9		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	36	AC019064.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	37	RP11.789F5.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	38	CTD.2161F6.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	39	AC078842.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	40	ARNTL2.AS1		1	HGNC:49892	BMAL2-AS1	ARNTL2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid	41	RP11.944C7.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	42	RP11.254I22.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	43	LINC00384		1	HGNC:42711	LINC00384	LINC00384		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid	44	RP11.109A6.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	45	RP11.297L17.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	46	PLS1.AS1		1	HGNC:40451	PLS1-AS1	PLS1.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid	47	RP11.785F11.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid	49	NLGN1.AS1		1	HGNC:40676	NLGN1-AS1	NLGN1.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	1	RP1.117P20.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	2	JMJD1C.AS1	JMJD1C-AS1	1	HGNC:28222	JMJD1C-AS1	JMJD1C.AS1	JMJD1C-AS1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	3	RP5.1023B21.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	4	RP3.512B11.3		1	HGNC:56039	DSP-AS1	RP3.512B11.3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	5	RP11.542F9.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	6	RP11.760D2.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	7	RP1.90J20.8		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	8	RP1.50J22.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	9	LINC01309		1	HGNC:50497	LINC01309	LINC01309		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	11	RP11.474P2.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	12	TEX40		1	HGNC:19231	CATSPERZ	TEX40		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	14	UBE2Q2L		1	HGNC:44656	UBE2Q2P16	UBE2Q2L		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	15	CTD.3187F8.11		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	16	SERPINE3		1	HGNC:24774	SERPINE3	SERPINE3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	18	RP11.973N13.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	19	CTC.254B4.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	20	LINC01360		1	HGNC:50593	LINC01360	LINC01360		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	23	RP11.407N17.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	25	RP11.417O18.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	26	RP11.745C15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	27	ENO1.AS1		1	HGNC:40214	ENO1-AS1	ENO1.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	28	RP11.431M7.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	29	AC108056.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	30	RP11.506B6.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	33	RP11.517B11.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	35	RP5.897D18.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	36	RP11.380D11.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	37	RP11.180O5.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	40	CTD.2649C14.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	41	AC079354.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	42	LINC01016		1	HGNC:48991	LINC01016	LINC01016		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	43	RP11.108H9.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	44	RP11.820I16.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	45	CTD.2013N24.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	48	RP11.805I24.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	49	AC007391.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	round_spermatid_like_germ_cell	50	GS1.18A18.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	spermatid_flagellar_germ_cell	1	SPDYE5		1	HGNC:35464	SPDYE5	SPDYE5		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	spermatid_flagellar_germ_cell	8	HMGA2		1	HGNC:5009	HMGA2	HMGA2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	spermatid_flagellar_germ_cell	9	AC114271.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	spermatid_flagellar_germ_cell	11	AC079742.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	spermatid_flagellar_germ_cell	13	LINC00588		1	HGNC:24494	LINC00588	LINC00588		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	spermatid_flagellar_germ_cell	16	RP11.515E23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	spermatid_flagellar_germ_cell	17	RP11.932O9.9		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	spermatid_flagellar_germ_cell	20	MRGPRG.AS1	MRGPRG-AS1	1	HGNC:26691	MRGPRG-AS1	MRGPRG.AS1	MRGPRG-AS1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	historical_refined	spermatid_flagellar_germ_cell	22	RIMBP3C		1	HGNC:33892	RIMBP3C	RIMBP3C		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	spermatid_flagellar_germ_cell	27	RP11.805I24.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	spermatid_flagellar_germ_cell	31	RP11.162D16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	spermatid_flagellar_germ_cell	36	LINC00567		1	HGNC:43711	LINC00567	LINC00567		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	spermatid_flagellar_germ_cell	44	DKFZP434H168		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	spermatid_flagellar_germ_cell	48	RP1.101D8.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	historical_refined	spermatogonia_early_germ_cell	6	C19orf84		1	HGNC:27112	C19orf84	C19orf84		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	historical_refined	spermatogonia_early_germ_cell	34	RP11.157E16.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	1	RP11.552I14.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	2	AC015922.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	5	FOXD3.AS1		1	HGNC:40241	FOXD3-AS1	FOXD3.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	germ_cell	6	RP11.676F20.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	8	CASC22		1	HGNC:50627	CASC22	CASC22		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	germ_cell	9	RP13.638C3.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	11	C6orf229		1	HGNC:49394	ARMH2	C6orf229		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	germ_cell	12	MEI4		1	HGNC:43638	MEI4	MEI4		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	germ_cell	13	RP11.428K3.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	14	GOLGA6A		1	HGNC:13567	GOLGA6A	GOLGA6A		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	germ_cell	15	RP11.171N4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	17	AC000099.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	19	RP11.67L3.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	20	RP11.547C13.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	21	RP11.114O8.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	22	C18orf63		1	HGNC:40037	C18orf63	C18orf63		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	germ_cell	26	RP11.473M10.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	28	CTB.113P19.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	29	RP11.532M24.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	31	CTD.2560E9.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	34	AC004381.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	35	RP11.506B6.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	38	GMNC		1	HGNC:40049	GMNC	GMNC		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	germ_cell	41	RP11.307P5.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	42	RP11.201M22.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	44	AC006116.17		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	45	RP4.665J23.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	46	HMGA2		1	HGNC:5009	HMGA2	HMGA2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	germ_cell	48	LINC01598		1	HGNC:51597	FAM242A	LINC01598		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	germ_cell	56	CTD.2170G1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	57	GOLGA6L22		1	HGNC:50289	GOLGA6L22	GOLGA6L22		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	germ_cell	60	RP4.650F12.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	62	AC009158.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	63	RP5.937E21.8		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	64	RP11.702F3.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	65	AC006277.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	66	RP11.542F9.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	67	AC073628.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	68	RP11.1223D19.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	69	SHANK2.AS1		1	HGNC:40014	SHANK2-AS1	SHANK2.AS1|SHANK2.AS2		HOLD_REFERENCE_ID_COLLISION	NO
+GSE45885	A5	germ_cell	70	ROPN1		1	HGNC:17692	ROPN1	ROPN1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	germ_cell	71	RP11.297L17.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	72	RBAKDN		1	HGNC:33770	RBAKDN	RBAKDN		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	germ_cell	74	HAR1B		1	HGNC:33118	HAR1B	HAR1B		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	germ_cell	75	RP11.568N6.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	77	RP11.231D20.2		1	HGNC:55254	IKBKB-DT	RP11.231D20.2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	germ_cell	79	RP11.369E15.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	84	RP11.818C3.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	85	ROPN1L.AS1		1	HGNC:39984	ROPN1L-AS1	ROPN1L.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	germ_cell	86	RP11.80B9.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	88	LINC01609		1	HGNC:51663	LINC01609	LINC01609		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	germ_cell	89	CTC.523E23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	90	MRGPRG.AS1	MRGPRG-AS1	1	HGNC:26691	MRGPRG-AS1	MRGPRG.AS1	MRGPRG-AS1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	A5	germ_cell	91	AC084082.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	92	RP11.259K15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	93	AC026471.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	germ_cell	95	RP11.29B9.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	somatic_stromal	37	RP11.767I20.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	somatic_stromal	70	HHIP.AS1		1	HGNC:44182	HHIP-AS1	HHIP.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	somatic_stromal	79	RP11.887P2.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	somatic_Sertoli	9	LINC00684		1	HGNC:44268	FAM236A	LINC00684		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	somatic_Sertoli	13	EPPIN		1	HGNC:15932	EPPIN	EPPIN		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	somatic_Sertoli	23	TRPC5OS		1	HGNC:40593	TRPC5OS	TRPC5OS		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	somatic_Sertoli	53	SMIM1		1	HGNC:44204	SMIM1	SMIM1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	somatic_Sertoli	90	GPR37		1	HGNC:4494	GPR37	GPR37		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	somatic_Sertoli	92	CHRM3.AS2		1	HGNC:43725	CHRM3-AS2	CHRM3.AS2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	somatic_Sertoli	97	RP11.284H18.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A5	immune_myeloid	5	CCL4L2		1	HGNC:24066	CCL4L2	CCL4L2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	immune_myeloid	25	MS4A7		1	HGNC:13371|HGNC:13378	MS4A4A|MS4A7		MS4A4A|MS4A8	HOLD_MULTIPLE_HGNC_SOURCE_IDS	NO
+GSE45885	A5	immune_myeloid	63	HLA.DQB1	HLA-DQB1	1	HGNC:4944	HLA-DQB1	HLA.DQB1	HLA-DQB1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	A5	immune_myeloid	64	HLA.DQA1	HLA-DQA1	1	HGNC:4942	HLA-DQA1	HLA.DQA1	HLA-DQA1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	A5	immune_myeloid	69	HLA.DMB	HLA-DMB	1	HGNC:4935	HLA-DMB	HLA.DMB	HLA-DMB	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	A5	immune_myeloid	85	ITGB2.AS1		1	HGNC:44304	ITGB2-AS1	ITGB2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A5	vascular_endothelial	23	PCAT19		1	HGNC:49593	PCAT19	PCAT19		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	4	TEX36.AS1		1	HGNC:49500	TEX36-AS1	TEX36.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	13	RP11.304L19.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	16	CTD.2006K23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	17	RP11.846C15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	22	AC007557.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	26	RP11.619L12.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	31	RP11.7M8.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	33	CCDC179		1	HGNC:44653	CCDC179	CCDC179		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	34	RP11.61J19.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	37	RP11.219E7.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	38	RP11.100N20.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	39	RP11.369E15.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	40	PRR7.AS1		1	HGNC:27961	PRR7-AS1	PRR7.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	42	RP11.38C18.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	44	SLIT1.AS1		1	HGNC:51198	SLIT1-AS1	SLIT1.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	45	C10orf105		1	HGNC:20304	C10orf105	C10orf105		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	46	LINC00606		1	HGNC:43931	LINC00606	LINC00606		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	49	RP11.1338A24.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	51	RP11.168O16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	52	AC010649.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	53	AC011518.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	55	CDRT8		1	HGNC:14387	CDRT8	CDRT8		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	59	ARHGAP26.AS1		1	HGNC:40792	ARHGAP26-AS1	ARHGAP26.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	62	RP5.956O18.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	63	RP5.1002M8.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	64	AC007557.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	65	GTF3C2.AS1		1	HGNC:40269	GTF3C2-AS1	GTF3C2.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	66	MSMP		1	HGNC:29663	MSMP	MSMP		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	67	RP11.768G7.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	68	LINC00919		1	HGNC:48610	LINC00919	LINC00919		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	69	LINC01227		1	HGNC:49680	LINC01227	LINC01227		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	73	RP11.156L14.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	75	ANO1.AS2		1	HGNC:33275	LINC02584	ANO1.AS2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	77	RP11.158I23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	78	FGF14.AS1		1	HGNC:40237	FGF14-AS1	FGF14.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	81	RP11.63A1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	83	AC079779.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	85	AC007557.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	86	RP4.584D14.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	90	FLJ27354		1	HGNC:53731	LRRC8C-DT	FLJ27354		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	92	RP11.981G7.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	93	RP11.87C12.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	94	MIR193BHG		1	HGNC:51945	MIR193BHG	MIR193BHG		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	95	CNTFR.AS1		1	HGNC:48712	CNTFR-AS1	CNTFR.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	elongating_late_spermatid	96	RP11.770E5.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	elongating_late_spermatid	99	RP11.810P12.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	3	RP11.171N4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	5	DPP10.AS3		1	HGNC:40939	DPP10-AS3	DPP10.AS3		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	round_elongating_spermatid	8	RP11.26N15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	9	AC073628.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	13	ERVW.1	ERVW-1	1	HGNC:13525	ERVW-1	ERVW.1	ERVW-1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	A7	round_elongating_spermatid	14	AP001048.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	15	C17orf98		1	HGNC:34492	SPMAP1	C17orf98		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	round_elongating_spermatid	16	RP11.101C21.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	17	CTB.181F24.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	19	RP11.876F14.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	20	RP11.254I22.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	21	LINC01628		1	HGNC:52259	LINC01628	LINC01628		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	round_elongating_spermatid	22	RP11.748C4.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	24	LINC01351		1	HGNC:50577	BRINP3-DT	LINC01351		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	round_elongating_spermatid	26	RP11.473M10.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	27	RP11.328K15.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	29	CTD.2170G1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	30	RP11.379I19.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	31	RP11.10A14.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	36	LINC00703		1	HGNC:44677	LINC00703	LINC00703		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	round_elongating_spermatid	37	AY269186.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	38	RP11.95M15.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	39	MLIP.AS1		1	HGNC:40963	MLIP-AS1	MLIP.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	round_elongating_spermatid	40	RP11.610J23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	42	RP11.734K21.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	43	RP11.626P14.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	44	LINC01505		1	HGNC:51186	LINC01505	LINC01505		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	round_elongating_spermatid	45	RP11.272J7.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	47	RP11.99L13.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	49	RP11.526A4.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	51	RP11.411B10.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	55	RP11.955H22.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	59	RP11.548M13.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	60	TRAC		1	HGNC:12029	TRAC	TRAC		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	round_elongating_spermatid	62	RP11.5P22.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	63	RP11.797E24.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	64	RP11.395P13.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	65	RP4.650F12.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	66	RP11.480O10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	67	AC016909.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	68	LINC00560		1	HGNC:42768	LINC00433	LINC00433|LINC00560		HOLD_REFERENCE_ID_COLLISION	NO
+GSE45885	A7	round_elongating_spermatid	69	LINC01531		1	HGNC:51270	LINC01531	LINC01531		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	round_elongating_spermatid	70	C6orf229		1	HGNC:49394	ARMH2	C6orf229		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	round_elongating_spermatid	71	RP11.90C4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	73	RP11.169N13.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	76	RP11.99L13.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	77	RP11.451L19.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	78	RP5.827L5.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	79	CTC.459M5.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	81	RP11.70F11.8		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	84	RP11.2C7.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	85	LINC00376		1	HGNC:42701	LINC00376	LINC00376		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	round_elongating_spermatid	86	RP11.157B13.7		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	88	C4orf47		1	HGNC:34346	CFAP96	C4orf47		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	round_elongating_spermatid	89	RP11.437J2.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	90	RP11.297L17.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	91	RP11.537A6.9		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	92	RP11.495P10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	94	HMMR.AS1		1	HGNC:49149	HMMR-AS1	HMMR.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	round_elongating_spermatid	96	TNNI3K		1	HGNC:19661	TNNI3K	TNNI3K		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	round_elongating_spermatid	98	AC104777.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	round_elongating_spermatid	99	AC068538.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	2	SPDYE5		1	HGNC:35464	SPDYE5	SPDYE5		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	9	HMGA2		1	HGNC:5009	HMGA2	HMGA2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	10	RP11.287D1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	12	CTAGE4		1	HGNC:24772|HGNC:33846	ARHGEF35|CTAGE4			HOLD_MULTIPLE_HGNC_SOURCE_IDS	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	19	OGFR.AS1		1	HGNC:40724	OGFR-AS1	OGFR.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	24	CTAGE9		1	HGNC:37275	CTAGE9	CTAGE9		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	47	MRGPRG.AS1	MRGPRG-AS1	1	HGNC:26691	MRGPRG-AS1	MRGPRG.AS1	MRGPRG-AS1	UNAMBIGUOUS_SYMBOL_LEVEL_CANDIDATE	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	48	RP11.374M1.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	50	RP11.395B7.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	56	RP4.533D7.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	57	RP4.555D20.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	59	RP11.760D2.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	62	LINC01516		1	HGNC:51211	LINC01516	LINC01516		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	67	LINC00588		1	HGNC:24494	LINC00588	LINC00588		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	69	CTD.2534I21.8		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	71	LINC01358		1	HGNC:49450	JUN-DT	LINC01135|LINC01358		HOLD_REFERENCE_ID_COLLISION	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	73	JHDM1D.AS1		1	HGNC:48959	KDM7A-DT	JHDM1D.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	83	DCDC2B		1	HGNC:32576	DCDC2B	DCDC2B		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	84	RP1.18D14.7		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	93	RP1.140K8.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	94	RP11.160N1.10		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	97	CTD.2314G24.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	spermatid_flagellar_germ_cell	99	GS1.18A18.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	9	CTC.523E23.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	14	RP11.620J15.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	15	RP11.217B1.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	16	POM121L7		1	HGNC:35444	POM121L7P	POM121L7		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	21	KB.1592A4.15		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	22	RP11.403N16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	27	ERICH3.AS1		1	HGNC:41093	ERICH3-AS1	ERICH3.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	33	RP11.646J21.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	36	AF131216.5		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	38	RP11.663P9.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	43	RP11.703C10.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	44	RP11.521O16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	47	LINC00964		1	HGNC:27226	LINC00964	LINC00964		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	49	CTC.338M12.5		1	HGNC:56031	TRIM7-AS2	CTC.338M12.5		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	50	RP11.588L15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	51	RP11.713M15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	52	RP11.755F10.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	54	RP1.191J18.66		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	56	RP11.404F10.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	59	RP11.46H11.12		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	60	RP11.390F4.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	63	RP11.702F3.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	65	AC009133.12		1	HGNC:56029	MVP-DT	AC009133.12		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	67	RP11.299H22.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	70	CTC.523E23.5		1	HGNC:56003	LINC02965	CTC.523E23.5		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	72	RP11.318A15.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	73	RP11.386I8.6		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	74	AC007383.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	77	RP11.293A21.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	78	RP1.40E16.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	79	AC021021.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	81	AF067845.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	87	RP1.37N7.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	89	TRIM6		1	HGNC:16277	TRIM6	TRIM6		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	93	AJ011932.1		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	94	RP11.356I2.4		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	97	AC084082.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_postmeiotic_transition_germ_cell	99	RP11.4C20.3		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	spermatogonia_early_germ_cell	14	PRR5		1	HGNC:31682	PRR5	PRR5		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	spermatogonia_early_germ_cell	20	LINC01511		1	HGNC:51200	LINC01511	LINC01511		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	spermatogonia_early_germ_cell	66	RP11.161M6.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	spermatogonia_early_germ_cell	100	C19orf84		1	HGNC:27112	C19orf84	C19orf84		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_spermatocyte	4	PRAP1		1	HGNC:23304	PRAP1	PRAP1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_spermatocyte	8	RP13.347D8.7		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_spermatocyte	10	LINC01120		1	HGNC:49265	LINC01120	LINC01120		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_spermatocyte	14	RAD51AP2		1	HGNC:34417	RAD51AP2	RAD51AP2		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_spermatocyte	16	CT47B1		1	HGNC:33293	CT47B1	CT47B1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_spermatocyte	28	MMP25.AS1		1	HGNC:51372	MMP25-AS1	MMP25.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_spermatocyte	35	C18orf63		1	HGNC:40037	C18orf63	C18orf63		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_spermatocyte	36	HOXB.AS1		1	HGNC:43744	HOXB-AS1	HOXB.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_spermatocyte	38	TEX13C		1	HGNC:52277	TEX13C	TEX13C		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_spermatocyte	45	TEX13D		1	HGNC:52278	TEX13D	TEX13D		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_spermatocyte	48	UBR5.AS1		1	HGNC:51661	UBR5-DT	UBR5.AS1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_spermatocyte	53	RP11.1C8.7		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_spermatocyte	55	HOTAIR		1	HGNC:33510	HOTAIR	HOTAIR		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_spermatocyte	57	RP11.353N14.2		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_spermatocyte	59	BHMG1		1	HGNC:44318	MEIOSIN	BHMG1		NO_TARGET_MATCH_IN_HGNC_SCREEN	NO
+GSE45885	A7	meiotic_spermatocyte	75	RP11.422P24.12		1					HOLD_NO_HGNC_SOURCE_ID	NO
+GSE45885	A7	meiotic_spermatocyte	82	U82695.5		1					HOLD_NO_HGNC_SOURCE_ID	NO

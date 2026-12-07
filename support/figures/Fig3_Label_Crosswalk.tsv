@@ -1,0 +1,30 @@
+source_cell_type	figure_label
+spermatogonia_early_germ_cell	Spermatogonia / early germ cell
+meiotic_spermatocyte	Meiotic spermatocyte
+meiotic_postmeiotic_germ_cell	Meiotic / postmeiotic germ cell
+meiotic_postmeiotic_transition_germ_cell	Meiotic-postmeiotic transition
+postmeiotic_round_spermatid	Postmeiotic round spermatid
+round_spermatid	Round spermatid
+round_spermatid_like_germ_cell	Round spermatid-like germ cell
+round_elongating_spermatid	Round-elongating spermatid
+postmeiotic_spermatid_biased_germ_cell	Postmeiotic spermatid-biased
+spermatid_flagellar_germ_cell	Spermatid flagellar germ cell
+elongating_late_spermatid	Elongating-late spermatid
+late_spermatid	Late spermatid
+round_late_spermatid_with_erythroid_signal	Round/late spermatid (erythroid signal)
+Sertoli_cell_like	Sertoli-like
+Sertoli_or_testicular_epithelial_secretory	Sertoli / testicular epithelial-secretory
+Leydig_cell	Leydig cell
+fibroblast_stromal	Fibroblast stromal
+fibroblast_ECM_stromal	Fibroblast ECM stromal
+peritubular_myoid_contractile_stromal	Peritubular myoid-contractile stromal
+peritubular_myoid_smooth_muscle	Peritubular myoid-smooth muscle
+pericyte_peritubular_smooth_muscle	Pericyte / peritubular smooth muscle
+endothelial_cell	Endothelial cell
+inflammatory_macrophage_monocyte	Macrophage / monocyte (inflammatory)
+macrophage	Macrophage
+mast_cell	Mast cell
+T_NK_cell	T / NK cell
+AZFa_enriched_peritubular_fibroblast_stromal	AZFa-enriched peritubular fibroblast
+AZFa_enriched_fibroblast_ECM_stromal	AZFa-enriched fibroblast ECM
+KS_enriched_fibroblast_stromal_Leydig_Sertoli_mixed	KS-enriched mixed somatic

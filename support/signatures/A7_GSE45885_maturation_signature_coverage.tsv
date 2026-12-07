@@ -1,0 +1,7 @@
+signature	signature_genes	matched_genes	matched_fraction
+elongating_late_spermatid	100	54	0.54
+round_elongating_spermatid	100	38	0.38
+spermatid_flagellar_germ_cell	100	77	0.77
+meiotic_postmeiotic_transition_germ_cell	100	62	0.62
+spermatogonia_early_germ_cell	100	96	0.96
+meiotic_spermatocyte	100	83	0.83

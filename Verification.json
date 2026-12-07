@@ -1,0 +1,103 @@
+{
+  "projection": {
+    "P147_C_Exact_Adult_Normal_Replay.tsv": {
+      "rows": 176,
+      "byte_identical": true,
+      "max_abs_delta": 0.0,
+      "numeric_differences": 0
+    },
+    "P147_C_Projection_Comparisons.tsv": {
+      "rows": 1143,
+      "byte_identical": true,
+      "max_abs_delta": 0.0,
+      "numeric_differences": 0
+    },
+    "P147_C_Projection_Recovery.tsv": {
+      "rows": 1143,
+      "byte_identical": true,
+      "max_abs_delta": 0.0,
+      "numeric_differences": 0
+    },
+    "P147_C_Sample_Metadata.tsv": {
+      "rows": 45,
+      "byte_identical": true,
+      "max_abs_delta": 0.0,
+      "numeric_differences": 0
+    },
+    "P147_C_Sample_Scores.tsv": {
+      "rows": 22479,
+      "byte_identical": true,
+      "max_abs_delta": 0.0,
+      "numeric_differences": 0
+    }
+  },
+  "inference": {
+    "P147_D_All_Adult_Normal_Inference.tsv": {
+      "rows": 1200,
+      "byte_identical": true,
+      "max_abs_delta": 0.0,
+      "numeric_differences": 0
+    },
+    "P147_D_Categorical_Score_Summaries.tsv": {
+      "rows": 2376,
+      "byte_identical": true,
+      "max_abs_delta": 0.0,
+      "numeric_differences": 0
+    },
+    "P147_D_Historical_Descriptive.tsv": {
+      "rows": 351,
+      "byte_identical": true,
+      "max_abs_delta": 0.0,
+      "numeric_differences": 0
+    },
+    "P147_D_Original_Method_Replay.tsv": {
+      "rows": 312,
+      "byte_identical": true,
+      "max_abs_delta": 0.0,
+      "numeric_differences": 0
+    },
+    "P147_D_Primary_Inference.tsv": {
+      "rows": 39,
+      "byte_identical": true,
+      "max_abs_delta": 0.0,
+      "numeric_differences": 0
+    },
+    "P147_D_Sensitivity_Comparison.tsv": {
+      "rows": 1200,
+      "byte_identical": true,
+      "max_abs_delta": 0.0,
+      "numeric_differences": 0
+    }
+  },
+  "secondary": {
+    "Categorical_Kruskal_Wallis.tsv": {
+      "rows": 84,
+      "byte_identical": true,
+      "max_abs_delta": 0.0,
+      "numeric_differences": 0
+    },
+    "Comparator_Sensitivity.tsv": {
+      "rows": 105,
+      "byte_identical": true,
+      "max_abs_delta": 0.0,
+      "numeric_differences": 0
+    },
+    "Compartment_Adjusted_OLS.tsv": {
+      "rows": 24,
+      "byte_identical": true,
+      "max_abs_delta": 0.0,
+      "numeric_differences": 0
+    }
+  },
+  "status": "PASS_PROCESSED_MATRIX_TO_FINAL_INFERENCE",
+  "scope": "fixed signatures, mapping decisions and processed matrices; not raw-to-reference reconstruction",
+  "tolerance": 1e-10,
+  "tested_environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3"
+  },
+  "all_scientific_tables_byte_identical": 14,
+  "reference_source_reexecution": "not performed"
+}

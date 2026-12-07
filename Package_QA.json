@@ -1,0 +1,15 @@
+{
+  "verified_scientific_tables": 14,
+  "byte_identical": 14,
+  "syntax_checks": {
+    "python": 10,
+    "shell": 4,
+    "R": "not tested; R unavailable"
+  },
+  "text_members_screened": 179,
+  "tsv_headers_screened": 102,
+  "pattern_hits": 0,
+  "privacy_limit": "heuristic pattern screening plus allowlisted data/source selection; author approval of rights and public release remains necessary",
+  "raw_reconstruction_tested": false,
+  "public_deposition": false
+}

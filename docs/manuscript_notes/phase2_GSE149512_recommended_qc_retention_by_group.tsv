@@ -1,5 +1,0 @@
-disease_group_curated	n_samples	n_cells_before	n_cells_after	n_removed	percent_retained
-AZFa_deletion	1	5434	5201	233	95.71218255428782
-Klinefelter_syndrome	3	8267	7712	555	93.2865610257651
-adult_normal_spermatogenesis	4	17157	16688	469	97.26642186862505
-idiopathic_NOA	3	21218	21084	134	99.36846074088038

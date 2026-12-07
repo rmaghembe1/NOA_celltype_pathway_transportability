@@ -1,0 +1,6 @@
+signature	signature_genes	matched_genes	matched_fraction
+germ_cell	100	44	0.44
+somatic_stromal	100	96	0.96
+somatic_Sertoli	100	93	0.93
+immune_myeloid	100	95	0.95
+vascular_endothelial	100	97	0.97

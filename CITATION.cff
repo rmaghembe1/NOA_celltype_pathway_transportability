@@ -1,18 +1,17 @@
 cff-version: 1.2.0
-title: "NOA cell-type pathway transportability workflow"
-message: "If you use this workflow, please cite the associated manuscript."
+message: "If you use this software, please cite this versioned release and the associated article."
+title: "Single-cell-informed transcriptomic projection in human non-obstructive azoospermia: reproducibility code, signatures and processed analytical outputs"
 type: software
+version: "2.0.0"
 authors:
   - family-names: Maghembe
     given-names: Reuben S.
-    email: rmaghembe@gmail.com
 repository-code: "https://github.com/rmaghembe1/NOA_celltype_pathway_transportability"
-abstract: "Reproducible workflow for single-cell-informed transcriptomic transportability analysis in human non-obstructive azoospermia."
+license: MIT
+abstract: "Reproducibility code, fixed signature and mapping resources, processed bulk expression matrices and analytical outputs for human non-obstructive azoospermia. The verified workflow reproduced all 14 analytical tables exactly from the supplied processed matrices and fixed signature and mapping inputs in the tested environment. Fresh raw-to-single-cell-reference reconstruction and complete figure regeneration were not tested. The MIT licence applies to author-owned software only; HGNC data are CC0, and GEO-derived data remain subject to their source terms as described in DATA_RIGHTS.md."
 keywords:
   - non-obstructive azoospermia
   - single-cell transcriptomics
   - bulk transcriptomics
-  - testis
-  - infertility
-  - transportability
-license: MIT
+  - germ-cell stage representation
+  - tissue composition

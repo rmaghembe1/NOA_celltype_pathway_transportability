@@ -1,0 +1,11 @@
+major_compartment	figure_label	Fig2B_RGB_hex
+germ_cell	Germ cells	#F9766E
+somatic_Sertoli	Sertoli	#00B0F6
+somatic_Leydig	Leydig	#00BF7C
+somatic_stromal	Stromal	#9490FF
+somatic_mixed	Mixed somatic	#00BFC4
+vascular_endothelial	Endothelial	#E86BF3
+vascular_mural_stromal	Mural / vascular stromal	#FF62BD
+immune_myeloid	Myeloid	#39B600
+immune_lymphoid	Lymphoid	#D89000
+immune_mast	Mast	#A3A601

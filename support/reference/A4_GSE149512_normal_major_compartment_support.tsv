@@ -1,0 +1,11 @@
+major_compartment	normal_cells	normal_donors_present	normal_donors_total	normal_donor_fraction	feasibility
+somatic_Leydig	16	3	4	0.75	NOT_SUPPORTED_NORMAL_ONLY
+immune_lymphoid	12	3	4	0.75	NOT_SUPPORTED_NORMAL_ONLY
+immune_mast	5	3	4	0.75	NOT_SUPPORTED_NORMAL_ONLY
+somatic_mixed	1	1	4	0.25	NOT_SUPPORTED_NORMAL_ONLY
+vascular_mural_stromal	32	4	4	1.0	SPARSE_EXPLORATORY_ONLY
+germ_cell	14852	4	4	1.0	SUPPORTED_FOR_NORMAL_ONLY_DERIVATION
+somatic_stromal	965	4	4	1.0	SUPPORTED_FOR_NORMAL_ONLY_DERIVATION
+somatic_Sertoli	501	4	4	1.0	SUPPORTED_FOR_NORMAL_ONLY_DERIVATION
+immune_myeloid	159	4	4	1.0	SUPPORTED_FOR_NORMAL_ONLY_DERIVATION
+vascular_endothelial	145	4	4	1.0	SUPPORTED_FOR_NORMAL_ONLY_DERIVATION

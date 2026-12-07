@@ -1,0 +1,13 @@
+# Data provenance and rights
+
+The MIT licence in LICENSE-CODE.txt applies to author-owned software, not to third-party data or annotation resources. The software licence continues the existing v1.0.0 MIT licence for author-owned code. No rights in third-party source data are transferred by this package.
+
+- GSE149512: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149512 (Zhao et al., Nature Communications 2020;11:5683). Derived signatures and aggregate cell/donor summaries; no cell-level count or metadata objects are redistributed.
+- GSE216907: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE216907 (Balagannavar et al., System Biology in Reproductive Medicine 2023;69:196-214). Processed gene-symbol TPM matrix (14 publicly accessioned samples), transcript mapping and derived scores.
+- GSE45885: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE45885 ; GPL6244: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6244 . Processed gene-symbol expression matrix (31 publicly accessioned samples), histology labels and derived scores.
+- NCBI GEO does not itself restrict distribution, but submitters can assert their own rights. See https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html . Use and redistribute the underlying data subject to their applicable terms; cite the original studies and GEO accession records.
+- HGNC data: `annotation/HGNC_complete_set.tsv`, retrieved 2026-12-01, CC0, original SHA256 93072525b78fe9af096a1ce20faf94aaa2f82344ee45bf690bd7111cf8937d6f. Source and attribution: https://www.genenames.org/ ; licence https://hgnc.genenames.org/about/license/ ; HGNC RRID:SCR_002827; Seal et al., Genenames.org: the HGNC resources in 2023. The full snapshot is retained to make the identity screen auditable.
+- GENCODE human release 39: https://www.gencodegenes.org/human/release_39.html . Derived mapping only; original GTF can be downloaded from the source.
+- Historical source-author annotation workbook: https://api.github.com/repos/zlyingithub/17-testis-single-cell-R-github-data/git/blobs/0a69b401ee92f5ab13c436926eaada46891c1120 (Git blob SHA1 0a69b401ee92f5ab13c436926eaada46891c1120; workbook SHA256 03ff5e40e9df0760d219b3ff2d5c210695ecb8e998a59f26cc0e67321dd50a66). The third-party workbook is not redistributed; only derived adjudication evidence is included.
+
+The tables identify public GEO sample accessions and biological group labels; no new participant-level identifying data, individual cell records, raw sequences, reviewer correspondence, editorial manuscripts, or authentication material are included. Redistribution and reuse of these matrices and associated summaries remain subject to the applicable original source-data terms. The MIT software licence does not supersede those terms.

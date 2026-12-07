@@ -1,7 +1,0 @@
-phase	status	main_outputs	interpretation_status
-Metadata audit and curation	complete	metadata_curated.tsv; curated group-count tables	Datasets and primary/validation roles defined
-GSE149512 single-cell reference	complete	QC-filtered Seurat object; refined annotations; canonical marker scores; signatures	Single-cell reference supports germ-cell, somatic, vascular and immune/niche compartment definitions
-GSE216907 bulk RNA-seq projection	complete	GENCODE-mapped gene TPM/count matrices; signature scores; NOA contrast statistics	NOA shows reduced germ-cell signatures and increased somatic/immune/stromal/interstitial signatures
-GSE45885 histology validation	complete	GPL6244 gene matrix; histology groups; severity-gradient statistics	Histology severity tracks germ-cell programme loss and immune/stromal/vascular programme increase
-Cross-dataset transportability	complete	Tiered cross-dataset tables; major and refined heatmaps	Major Tier 1 signatures: immune_myeloid, germ_cell, somatic_stromal, somatic_mixed
-Manuscript-ready tables and figures	mostly_complete	Figure manifests; manuscript-ready TSV tables; figure legend draft	Ready for Results drafting; final figure numbering pending

@@ -1,2 +1,0 @@
-strategy	n_clusters_total	n_clusters_with_markers	n_marker_rows	min_pct_threshold	logfc_threshold	test	max_cells_per_ident
-FindMarkers cluster-by-cluster; max.cells.per.ident=1000; only.pos=TRUE	36	36	76677	0.25	0.25	wilcox	1000
